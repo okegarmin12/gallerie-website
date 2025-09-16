@@ -21,7 +21,7 @@
               <NuxtLink to="/leistungen" title="Leistungen: Webdesign & SEO" class="headerLink">Leistungen</NuxtLink>
             </li>
             <li class="nav-item">
-              <NuxtLink to="/ueber-uns" title="FastglobeIT kennenlernen" class="headerLink">Über uns</NuxtLink>
+              <NuxtLink to="/ueber-uns" title="FastglobeIT kennenlernen" class="headerLink">Über mich</NuxtLink>
             </li>
 
           </ul>

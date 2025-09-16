@@ -12,7 +12,7 @@
             </p>
 
             <div class="mt-6 btn-row fade-in mt-5 delay-4">
-              <a class="btn btn-primary" href="tel:+491786565122" aria-label="Jetzt anrufen">Anrufen: +49&nbsp;178&nbsp;6565122</a>
+              <a class="btn btn-primary " style="font-size: 14px;" href="tel:+491786565122" aria-label="Jetzt anrufen">Anrufen: +49&nbsp;178&nbsp;6565122</a>
               <a class="btn btn-secondary" href="mailto:fastglobeit@gmail.com" aria-label="E‑Mail senden">E‑Mail schreiben</a>
             </div>
           </header>

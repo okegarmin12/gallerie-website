@@ -5,7 +5,7 @@
       <v-row style="width: 100%; min-height: 720px" class="ma-0 align-center">
         <v-col cols="12" md="7" class="d-flex justify-center align-center">
           <header class="hero-text">
-            <h1 class="fade-in delay-1" itemprop="name">Über uns – FastglobeIT</h1>
+            <h1 class="fade-in delay-1" itemprop="name">Über mich – FastglobeIT</h1>
             <h2 class="fade-in delay-2">Ehrlich. Strategisch. Ergebnisorientiert.</h2>
             <p class="fade-in pt-5 delay-3" itemprop="description">
               Wir sind Ihre Webdesign- & SEO-Agentur aus NRW. <br> Unser Anspruch: Websites, die nicht nur gut aussehen

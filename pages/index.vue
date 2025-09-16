@@ -4,18 +4,19 @@
     <v-row style="width: 100%; height: 800px" class="ma-0">
       <v-col  cols="12" class="d-flex justify-center align-center" md="7">
         <header class="hero-text ">
-          <h1 class="fade-in delay-1" itemprop="name">Ihre Webdesign-Agentur aus NRW</h1>
+          <h1 class="fade-in delay-1" itemprop="name">Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.</h1>
 
           <h2 class="fade-in delay-2">
-            Sichtbar, schnell, strategisch
+            Digitale 3D-Rundgänge für effiziente Immobilienverwaltung
           </h2>
           <p class="fade-in pt-5 delay-3" itemprop="description">
-            FastglobeIT hilft Unternehmen beim Aufbau moderner Websites <br>
-            mit High-End-Design, klarem Fokus und 100 % strategisch.
+            Wir erfassen Immobilien mit modernen 3D-Scans und schaffen digitale Rundgänge, <br>
+            die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
           </p>
+
           <p class="fade-in pt-5 delay-4">
-            Sichtbarkeit erhöhen.Schnell Kunden gewinnen. Digital wachsen.<br>
-            Mit maßgeschneiderten Weblösungen & SEO-optimierter Strategie.
+            So gewinnen Teams Zeit, entlasten den Alltag und präsentieren Objekte <br>
+            professionell und zukunftsorientiert für Eigentümer, Mieter und Verwalter.
           </p>
         </header>
       </v-col>
@@ -35,47 +36,62 @@
       </v-col>
     </v-row>
   </section>
-  <section class="section2 d-flex align-center contact-page" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/Service">
-    <v-row style="width: 100%; " class="ma-0 align-center">
-      <v-col  cols="12" class="d-flex align-center" md="12">
 
-          <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
 
-            <v-col md="8" cols="12">
-              <h2 style="color: white" class="center fade-scroll delay-2 fs-50">Erfolgreiche Websites für kleine und mittelständische Unternehmen</h2>
 
-            </v-col>
-            <v-col md="8" cols="12" >
-              <p style="color: white" class="center fade-scroll fs-24  delay-3 mt-5">
-                Jedes Jahr besuchen tausende potenzielle Kunden die von uns entwickelten Webprojekte.
-                Wir erstellen SEO-optimierte Websites für kleine und mittelständische Unternehmen (KMU),
-                die Sichtbarkeit und Gewinn nachhaltig steigern.
-              </p>
+  <section class="section2 d-flex align-center contact-page" itemscope aria-label="Leistungen" itemtype="https://schema.org/Service">
+    <v-row style="width: 100%;" class="ma-0 align-center">
+      <v-col cols="12" class="d-flex align-center" md="12">
+        <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
 
-            </v-col>
-            <v-col md="8" cols="12" class="d-flex fade-scroll delay-4 justify-center" >
-              <NuxtLink class="btn d-none d-sm-inline-block" to="/leistungen" title="Unsere Leistungen">
-                Unsere Projekte
-              </NuxtLink>
-            </v-col>
-          </v-row>
+          <v-col md="8" cols="12">
+            <h2 style="color: white" class="center fade-scroll delay-2 fs-50" itemprop="name">
+              Unsere Leistungen im Überblick
+            </h2>
+          </v-col>
+
+          <v-col md="8" cols="12">
+            <p style="color: white" class="center fade-scroll fs-24 delay-3 mt-5" itemprop="description">
+              Von digitalen Hausaufnahmen bis zu ergänzenden Servicepaketen:
+              Entdecken Sie, wie wir Immobilienprozesse vereinfachen und modern gestalten.
+              Alle Details finden Sie auf unserer Leistungsseite.
+            </p>
+          </v-col>
+
+          <v-col md="8" cols="12" class="d-flex fade-scroll delay-4 justify-center">
+            <NuxtLink class="btn d-none d-sm-inline-block" to="/leistungen" title="Unsere Leistungen">
+              Zu den Leistungen
+            </NuxtLink>
+          </v-col>
+
+        </v-row>
       </v-col>
     </v-row>
   </section>
+
+
+
+
+
+
+
   <section class="section3 d-flex align-center contact-page-white" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/CreativeWork">
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col  cols="12" class="d-flex align-center" md="12">
         <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
           <v-col md="6" cols="12" class="d-flex justify-center">
             <div>
-              <h2  class=" fade-scroll delay-2 fs-50">Unsere Webdesign Projekte <br> im Überblick</h2>
-              <h3 class="fade-scroll fs-24 delay-3 mt-5">Strategisches Design für mehr Sichtbarkeit</h3>
+              <h2  class=" fade-scroll delay-2 fs-50">Matterport 3D-Scans für <br> Ihre Immobilien</h2>
+              <h3 class="fade-scroll fs-24 delay-3 mt-5">Gebäude digital erfassen, virtuell erleben, jederzeit teilen</h3>
 
               <p  class=" fade-scroll fs-24  delay-3 mt-5">
-                Professionelles Webdesign ist mehr als nur schön. <br> Es ist ein strategisches Investment in die Zukunft Ihres Unternehmens.
-                <br> <br>
-                Wir entwickeln keine schnellen oder billigen Lösungen, <br> sondern realisieren digitale Auftritte mit klaren Zielen:
-                <br> mehr Sichtbarkeit, mehr Kunden, messbare Ergebnisse.
+                Matterport ist ein innovatives 3D-Kamerasystem, <br>
+                das reale Räume millimetergenau erfasst und daraus interaktive, <br>  begehbare Modelle erstellt. <br>
+                <br>
+                Mit diesen virtuellen Rundgängen lassen sich Immobilien online erkunden, <br>
+                wichtige Details markieren und Grundrisse automatisch ableiten. <br>
+                So werden Besichtigungen, Dokumentationen und Abstimmungen <br>
+                schneller, einfacher und ortsunabhängig.
               </p>
             <NuxtLink class="btn fade-scroll d-none d-sm-inline-block" to="/projekte" title="Unsere Leistungen">
               Unsere Projekte
@@ -120,15 +136,17 @@
       </v-col>
     </v-row>
   </section>
+
+
   <section id="angebote" class="section4 d-flex align-center contact-page-reverse" itemscope itemtype="https://schema.org/OfferCatalog" aria-label="Preise & Angebote"
   >
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col md="12" cols="12" class="d-flex justify-center">
         <div>
-          <h2 class=" fs-50">Unsere Angebote für jedes Budget</h2>
-          <p class=" fs-24  mt-5">
-            Transparent. Skalierbar. Passend für Ihre Unternehmensgröße.<br>
-            Wählen Sie das Paket, das am besten zu Ihren Zielen passt.
+          <h2 class=" fs-50">Unsere Pakete für digitale Immobilienaufnahmen</h2>
+          <p class=" fs-24 center mt-5">
+            Ob Grundausstattung oder Rundumservice wählen Sie das Paket, das zu Ihrem Objekt passt. <br>
+            Alle Angebote sind transparent kalkuliert und lassen sich flexibel kombinieren.
           </p>
         </div>
       </v-col>
@@ -262,6 +280,9 @@
 
     </v-row>
   </section>
+
+
+
   <section class="section5 d-flex align-center contact-page-black" itemscope aria-label="SEO-Bereich" itemtype="https://schema.org/Service">
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col cols="12" class="d-flex align-center" md="12">
