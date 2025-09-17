@@ -22,7 +22,7 @@
           <NuxtImg
               class="fade-in delay-2"
               itemprop="image"
-              src="/img/ueberuns.webp"
+              src="/img/ueberUns.webp"
               alt="FastglobeIT – Teamfoto"
               width="600"
               height="400"
