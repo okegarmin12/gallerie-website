@@ -27,11 +27,11 @@
             class="fade-in delay-2"
             itemprop="image"
             src="/img/Globus.webp"
-            alt="FastglobeIT – Webdesign-Agentur für Unternehmen"
+            alt="Inmmo warto – Webdesign-Agentur für Unternehmen"
             width="600"
             height="600"
             loading="lazy"
-            title="FastglobeIT – Webdesign & SEO für Unternehmen in NRW"
+            title="Inmmo warto – Hausverwaltung digitalisierung im Saarland"
         />
       </v-col>
     </v-row>
@@ -93,9 +93,7 @@
                 So werden Besichtigungen, Dokumentationen und Abstimmungen <br>
                 schneller, einfacher und ortsunabhängig.
               </p>
-            <NuxtLink class="btn fade-scroll d-none d-sm-inline-block" to="/projekte" title="Unsere Leistungen">
-              Unsere Projekte
-            </NuxtLink>
+
             </div>
           </v-col>
           <v-col md="6" cols="12" class="image-stack">
@@ -107,16 +105,16 @@
                   width="720"
                   height="390"
                   loading="lazy"
-                  title="Webdesign Desktop FastglobeIT"
+                  title="Inmmo warto Hausverwaltung"
               />
               <NuxtImg
                   class="fade-scroll delay-2 image-tablet"
                   src="/img/mputablet.webp"
-                  alt="Responsive Webdesign Tablet-Ansicht – FastglobeIT Agentur Hagen Dortmund NRW"
+                  alt="Inmmo warto Saarland"
                   width="314"
                   height="420"
                   loading="lazy"
-                  title="Webdesign Tablet FastglobeIT"
+                  title="Inmmo warto vorschaubild digittalisierung"
               />
               <NuxtImg
                   class="fade-scroll delay-3 image-mobile"
@@ -125,7 +123,7 @@
                   width="195"
                   height="335"
                   loading="lazy"
-                  title="Webdesign Mobile FastglobeIT"
+                  title="Inmmo warto Metaport"
               />
             </div>
 
@@ -152,7 +150,7 @@
       </v-col>
 
       <v-row class="ma-0 pt-5 d-flex justify-center">
-        <!-- Paket 1 – Starter -->
+        <!-- Paket 1 – Hauptpaket: Digitale Hausaufnahme -->
         <v-col md="3" cols="12" class="d-flex mt-4 justify-center fade-scroll">
           <div style="min-height: 600px">
             <div class="price-card delay-1" itemscope itemtype="https://schema.org/Offer">
@@ -160,30 +158,28 @@
                   ref="fadeImage"
                   class="fade-in delay-1 cardimg"
                   src="/img/card1.webp"
-                  alt="Starter Webdesign – FastglobeIT"
+                  alt="Hauptpaket – Digitale Hausaufnahme der Gemeinschaftsflächen"
                   width="350"
                   height="250"
                   loading="lazy"
-                  title="Starter Webdesign – Für Einzelunternehmen"
+                  title="Hauptpaket – Digitale Hausaufnahme (Gemeinschaftsflächen)"
               />
               <div class="innercard">
-                <h3 itemprop="name">Starter</h3>
-                <p class="price" itemprop="price">500 €</p>
-                <p itemprop="description">
-                  Für Einzelunternehmen oder lokale Dienstleister mit schlankem Onepager.
+                <h3 itemprop="name">Digitale Hausaufnahme</h3>
+                <p itemprop="description" class="center">
+                  3D-Erfassung aller relevanten Gemeinschaftsflächen als Grundlage für Verwalter, Eigentümer, Mieter und Dienstleister.
                 </p>
                 <ul>
-                  <li>1 Seite im individuellen Design</li>
-                  <li>Responsive & mobiloptimiert</li>
-                  <li>Basis-SEO & Kontaktformular</li>
-                  <li>DSGVO (Impressum, Datenschutz)</li>
+                  <li>Matterport-3D-Aufnahme von Eingangsbereich, Treppenhaus, Keller, Heizungsraum</li>
+                  <br>
+                  <li>Digitale Beschriftung der wichtigen Punkte</li>
                 </ul>
               </div>
             </div>
           </div>
         </v-col>
 
-        <!-- Paket 2 – Business -->
+        <!-- Paket 2 – Wohnungsaufnahme (einzeln buchbar) -->
         <v-col md="3" cols="12" class="d-flex mt-4 justify-center fade-scroll">
           <div style="min-height: 600px">
             <div class="price-card delay-2" itemscope itemtype="https://schema.org/Offer">
@@ -191,30 +187,30 @@
                   ref="fadeImage"
                   class="fade-in delay-2 cardimg"
                   src="/img/card2.webp"
-                  alt="Business Webdesign – FastglobeIT"
+                  alt="Wohnungsaufnahme – einzelne Einheiten als virtueller 3D-Rundgang"
                   width="350"
                   height="250"
                   loading="lazy"
-                  title="Business Webdesign – Für KMUs"
+                  title="Wohnungsaufnahme – einzeln buchbar"
               />
               <div class="innercard">
-                <h3 itemprop="name">Business</h3>
-                <p class="price" itemprop="price">1.200 €</p>
-                <p itemprop="description">
-                  Ideal für kleine Unternehmen mit Blogfunktion und erweiterter SEO.
+                <h3 itemprop="name">Digitale Wohnungsaufnahme</h3>
+                <p itemprop="description" class="center">
+                  Präzise 3D-Erfassung einzelner Wohneinheiten – ideal für Vermietung, Dokumentation und Abstimmungen.
                 </p>
                 <ul>
-                  <li>Bis zu 5 Inhaltsseiten</li>
-                  <li>Blogfunktion & CMS</li>
-                  <li>Erweiterte OnPage-SEO</li>
-                  <li>Analytics & Cookie-Banner</li>
+                  <li>Realistischer 3D-Rundgang der Einheit</li>
+                  <br>
+                  <li>Klare Darstellung von Zustand & Ausstattung</li>
+                  <br>
+                  <li>Optimal zur Vorbereitung virtueller Besichtigungen</li>
                 </ul>
               </div>
             </div>
           </div>
         </v-col>
 
-        <!-- Paket 3 – Premium -->
+        <!-- Paket 3 – Mieter-Komfort-Paket -->
         <v-col md="3" cols="12" class="d-flex mt-4 justify-center fade-scroll">
           <div style="min-height: 600px">
             <div class="price-card delay-3" itemscope itemtype="https://schema.org/Offer">
@@ -222,30 +218,30 @@
                   ref="fadeImage"
                   class="fade-in delay-3 cardimg"
                   src="/img/card3.webp"
-                  alt="Premium Webdesign – FastglobeIT"
+                  alt="Mieter-Komfort-Paket – virtuelle Wohnungsbesichtigungen"
                   width="350"
                   height="250"
                   loading="lazy"
-                  title="Premium Webdesign – Für Unternehmen mit Anspruch"
+                  title="Mieter-Komfort-Paket"
               />
               <div class="innercard">
-                <h3 itemprop="name">Premium</h3>
-                <p class="price" itemprop="price">2.000 €</p>
-                <p itemprop="description">
-                  Für Unternehmen mit Fokus auf Sichtbarkeit, SEO & skalierbare Inhalte.
+                <h3 itemprop="name">Mieter-Komfort-Paket</h3>
+                <p itemprop="description" class="center">
+                  Virtuelle Besichtigungen für Interessenten bequem von zuhause.
                 </p>
                 <ul>
-                  <li>Bis zu 10 Seiten + Blog</li>
-                  <li>Animationen & Effekte</li>
-                  <li>Technische SEO (Sitemap, Schema)</li>
-                  <li>Performance & Core Web Vitals</li>
+                  <li>Durchführung virtueller Wohnungsbesichtigungen</li>
+                  <br>
+                  <li>Einholung von Interessenten-Infos per Checkliste</li>
+                  <br>
+                  <li>Zeitsparende Vorauswahl & klare Kommunikation</li>
                 </ul>
               </div>
             </div>
           </div>
         </v-col>
 
-        <!-- Paket 4 – SEO & Pflege -->
+        <!-- Paket 4 – Vermietungs-Komplettpaket -->
         <v-col md="3" cols="12" class="d-flex mt-4 justify-center fade-scroll">
           <div style="min-height: 600px">
             <div class="price-card delay-4" itemscope itemtype="https://schema.org/Offer">
@@ -253,23 +249,23 @@
                   ref="fadeImage"
                   class="fade-in delay-4 cardimg"
                   src="/img/card4.webp"
-                  alt="SEO & Pflege – FastglobeIT"
+                  alt="Vermietungs-Komplettpaket – Organisation, virtuelle Besichtigungen, Übergabedokumentation"
                   width="350"
                   height="250"
                   loading="lazy"
-                  title="SEO & laufende Pflege"
+                  title="Vermietungs-Komplettpaket"
               />
               <div class="innercard">
-                <h3 itemprop="name">SEO & Pflege</h3>
-                <p class="price ml-4" itemprop="price">ab 150 €/Monat</p>
-                <p itemprop="description">
-                  Monatliche SEO-Optimierung & kleine Anpassungen für Bestandskunden.
+                <h3 itemprop="name">Vermietungs-Komplettpaket</h3>
+                <p itemprop="description" class="center">
+                  Rundum-Service von A bis Z: virtuelles Vermietungsmanagement inklusive Übergabevorbereitung.
                 </p>
                 <ul>
-                  <li>SEO-Monitoring & Anpassungen</li>
-                  <li>Kleine Designupdates</li>
-                  <li>Performance-Optimierung</li>
-                  <li>Monatsreport & Beratung</li>
+                  <li> Mieter-Komfort-Paket inklusiv</li>
+                  <br>
+                  <li>Organisation & Durchführung der virtuellen Besichtigungen</li>
+                  <br>
+                  <li>Vorbereitung der Übergabe inkl. Zustandsdokumentation</li>
                 </ul>
               </div>
             </div>
@@ -278,37 +274,49 @@
       </v-row>
 
 
+
     </v-row>
   </section>
 
 
 
-  <section class="section5 d-flex align-center contact-page-black" itemscope aria-label="SEO-Bereich" itemtype="https://schema.org/Service">
+  <section class="section5 d-flex align-center contact-page-black" itemscope aria-label="Digitale Immobilienverwaltung" itemtype="https://schema.org/Service">
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col cols="12" class="d-flex align-center" md="12">
         <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
 
+          <!-- Überschrift -->
           <v-col md="8" cols="12">
             <h2 style="color: white" class="center fade-scroll delay-2 fs-50">
-              Warum SEO für Unternehmen so wichtig ist
+              Immobilienverwaltung neu gedacht – digital und zukunftssicher
             </h2>
-
           </v-col>
 
+          <!-- Textbereich -->
           <v-col md="8" cols="12">
             <p style="color: white" class="center fade-scroll fs-24 delay-3 mt-5">
-              Als Webagentur aus der Region Hagen und Dortmund unterstützen wir kleine und mittelständische Unternehmen (KMU) in ganz Deutschland dabei, online sichtbar zu werden. Denn eine Website allein genügt nicht, sie muss bei Google gefunden werden.
-              <br> <br> Unsere erfahrenen Webdesigner und SEO-Experten sorgen dafür, dass Ihre Seite technisch sauber, inhaltlich relevant und lokal auffindbar ist. Wir analysieren Suchbegriffe, optimieren Texte und verbessern die Ladegeschwindigkeit Ihrer Website. So machen wir Sie nicht nur bei Google sichtbar, sondern helfen Ihnen dabei, neue Kunden zu gewinnen, nachhaltig, messbar und individuell.
+              Die Anforderungen an moderne Immobilienverwaltungen wachsen stetig:
+              mehr gesetzliche Vorgaben, höhere Service-Erwartungen, knappe Zeitressourcen.
+              Digitale Lösungen werden so vom Vorteil zur Notwendigkeit.
+              <br><br>
+              Mit Matterport-3D-Scans lassen sich Gebäude vollständig und detailgenau abbilden.
+              Virtuelle Rundgänge ersetzen viele Vor-Ort-Begehungen, erleichtern Abstimmungen
+              und liefern eine dauerhafte, nachvollziehbare Dokumentation.
             </p>
 
             <p style="color: white" class="center fade-scroll fs-20 delay-4 mt-3">
-              Gerne beraten wir Sie kostenlos und unverbindlich. Direkt vor Ort in Hagen oder Dortmund oder digital deutschlandweit. Wir zeigen Ihnen konkrete SEO-Potenziale für Ihre Website.
+              Meine Aufgabe ist es, diese Technologie für Ihre Objekte nutzbar zu machen –
+              von der Planung der Aufnahmen über die Umsetzung vor Ort bis zur
+              strukturierten Bereitstellung der digitalen Modelle. So entsteht eine
+              nahtlose Verbindung zwischen technischer Innovation und dem
+              praktischen Alltag Ihrer Verwaltung.
             </p>
           </v-col>
 
+          <!-- Call to Action -->
           <v-col md="8" cols="12" class="d-flex fade-scroll delay-4 justify-center">
-            <NuxtLink class="btn d-none d-sm-inline-block" to="/kontakt" title="Beratung durch kontakt">
-            Lass dich beraten
+            <NuxtLink class="btn d-none d-sm-inline-block" to="/kontakt" title="Projekt besprechen">
+              Projekt besprechen
             </NuxtLink>
           </v-col>
 
@@ -316,6 +324,7 @@
       </v-col>
     </v-row>
   </section>
+
 </div>
 
 </template>
@@ -346,32 +355,31 @@ onMounted(() => {
 
 
 useHead({
-  title: 'Webdesign & SEO aus NRW – FastglobeIT',
+  title: 'immowarto – Digitale Immobilien & Matterport 3D | Virtuelle Rundgänge',
   htmlAttrs: { lang: 'de' },
   meta: [
-    { name: 'description', content: 'Ihre Webdesign-Agentur aus Hagen & Dortmund – moderne Websites, SEO & digitales Wachstum für KMU in Deutschland. Jetzt kostenlose Erstberatung sichern!' },
+    { name: 'description', content: 'Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge für Mehrfamilienhäuser. Weniger Vor-Ort-Termine, mehr Transparenz und Effizient.' },
     { name: 'robots', content: 'index, follow' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-    { name: 'keywords', content: 'Webdesign NRW, SEO Agentur Hagen, SEO Dortmund, Website erstellen lassen, Webagentur KMU, Core Web Vitals, Responsive Webdesign, Technische SEO' },
-    { name: 'author', content: 'FastglobeIT Franke/Graf GbR' },
-    { name: 'publisher', content: 'FastglobeIT Franke/Graf GbR' },
+    { name: 'keywords', content: 'Matterport 3D Scan, virtuelle Rundgänge, digitale Immobilienverwaltung, Hausaufnahme, Wohnungsaufnahme, Saarland, Deutschland' },
+
     // Open Graph
-    { property: 'og:title', content: 'Webdesign & SEO aus NRW – FastglobeIT' },
-    { property: 'og:description', content: 'Ihre Agentur für Webentwicklung, SEO & digitale Strategien aus Hagen – mit High-End-Design & 100 % Strategie.' },
+    { property: 'og:title', content: 'immowarto – Digitale Immobilien & Matterport 3D' },
+    { property: 'og:description', content: 'Digitale 3D-Rundgänge und Hausaufnahmen mit Matterport: effizient, transparent, ortsunabhängig.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://fastglobeit.de/' },
-    { property: 'og:image', content: 'https://fastglobeit.de/img/Logo.webp' },
+    { property: 'og:url', content: 'https://immowarto.de/' },
+    { property: 'og:image', content: 'https://immowarto.de/img/Logo.webp' },
     { property: 'og:locale', content: 'de_DE' },
 
     // Twitter
     { name: 'twitter:card', content: 'summary_large_image' },
-    { name: 'twitter:title', content: 'FastglobeIT – Webdesign & SEO aus NRW' },
-    { name: 'twitter:description', content: 'Strategisches Webdesign & SEO für Unternehmen aus NRW. Jetzt starten mit FastglobeIT.' },
-    { name: 'twitter:image', content: 'https://fastglobeit.de/img/Logoe.webp' }
+    { name: 'twitter:title', content: 'immowarto – Digitale Immobilien & Matterport 3D' },
+    { name: 'twitter:description', content: '3D-Scans, virtuelle Rundgänge und digitale Dokumentation für Immobilien.' },
+    { name: 'twitter:image', content: 'https://immowarto.de/img/Logo.webp' }
   ],
   link: [
-    { rel: 'canonical', href: 'https://fastglobeit.de/' },
-    { rel: 'alternate', hreflang: 'de-DE', href: 'https://fastglobeit.de/' },
+    { rel: 'canonical', href: 'https://immowarto.de/' },
+    { rel: 'alternate', hreflang: 'de-DE', href: 'https://immowarto.de/' },
     { rel: 'preload', as: 'image', href: '/img/Globus.webp', imagesrcset: '/img/Globus.webp 600w', imagesizes: '(min-width:1024px) 600px, 70vw', fetchpriority: 'high' as any },
   ],
   script: [
@@ -381,135 +389,66 @@ useHead({
         '@context': 'https://schema.org',
         '@graph': [
           {
-            '@type': 'LocalBusiness',
-            '@id': 'https://fastglobeit.de/#org',
-            'name': 'FastglobeIT Franke/Graf GbR',
-            'url': 'https://fastglobeit.de/',
-            'logo': 'https://fastglobeit.de/img/Logo.webp',
-            'image': 'https://fastglobeit.de/img/Logo.webp',
-            'telephone': '+491786565122',
-            'email': 'fastglobeit@gmail.com',
-            'address': {
-              '@type': 'PostalAddress',
-              'streetAddress': 'Roggenkamp 8',
-              'postalCode': '58093',
-              'addressLocality': 'Hagen',
-              'addressCountry': 'DE'
-            },
-            'areaServed': [
-              { '@type': 'AdministrativeArea', 'name': 'Nordrhein-Westfalen' },
-              { '@type': 'Country', 'name': 'Deutschland' }
-            ],
-            'sameAs': [
-            ]
+            '@type': 'Organization',
+            '@id': 'https://immowarto.de/#org',
+            'name': 'immowarto',
+            'url': 'https://immowarto.de/',
+            'logo': 'https://immowarto.de/img/Logo.webp',
+            'image': 'https://immowarto.de/img/Logo.webp',
+            'sameAs': []
           },
           {
             '@type': 'WebSite',
-            '@id': 'https://fastglobeit.de/#website',
-            'url': 'https://fastglobeit.de/',
-            'name': 'FastglobeIT',
-            'publisher': { '@id': 'https://fastglobeit.de/#org' },
+            '@id': 'https://immowarto.de/#website',
+            'url': 'https://immowarto.de/',
+            'name': 'immowarto',
+            'publisher': { '@id': 'https://immowarto.de/#org' },
             'inLanguage': 'de',
             'potentialAction': {
               '@type': 'SearchAction',
-              'target': 'https://fastglobeit.de/suche?q={search_term_string}',
+              'target': 'https://immowarto.de/suche?q={search_term_string}',
               'query-input': 'required name=search_term_string'
             }
           },
           {
             '@type': 'WebPage',
-            '@id': 'https://fastglobeit.de/#webpage',
-            'url': 'https://fastglobeit.de/',
-            'name': 'Webdesign & SEO aus NRW – FastglobeIT',
-            'isPartOf': { '@id': 'https://fastglobeit.de/#website' },
+            '@id': 'https://immowarto.de/#webpage',
+            'url': 'https://immowarto.de/',
+            'name': 'Digitale Immobilien & Matterport 3D – immowarto',
+            'isPartOf': { '@id': 'https://immowarto.de/#website' },
             'inLanguage': 'de',
-            'about': { '@id': 'https://fastglobeit.de/#org' },
+            'about': { '@id': 'https://immowarto.de/#org' },
             'primaryImageOfPage': {
               '@type': 'ImageObject',
-              'contentUrl': 'https://fastglobeit.de/img/Logo.webp'
+              'contentUrl': 'https://immowarto.de/img/logo-immowarto.webp'
             }
           },
           {
             '@type': 'OfferCatalog',
-            '@id': 'https://fastglobeit.de/#angebote',
-            'name': 'Pakete',
+            '@id': 'https://immowarto.de/#angebote',
+            'name': 'Pakete – Digitale Immobilienaufnahmen',
             'itemListElement': [
-              {
-                '@type': 'ListItem',
-                'position': 1,
-                'item': {
-                  '@type': 'Offer',
-                  '@id': 'https://fastglobeit.de/#offer-starter',
-                  'name': 'Starter',
-                  'priceCurrency': 'EUR',
-                  'price': '500',
-                  'availability': 'https://schema.org/InStock',
-                  'category': 'Webdesign',
-                  'seller': { '@id': 'https://fastglobeit.de/#org' }
-                }
-              },
-              {
-                '@type': 'ListItem',
-                'position': 2,
-                'item': {
-                  '@type': 'Offer',
-                  '@id': 'https://fastglobeit.de/#offer-business',
-                  'name': 'Business',
-                  'priceCurrency': 'EUR',
-                  'price': '1200',
-                  'availability': 'https://schema.org/InStock',
-                  'category': 'Webdesign',
-                  'seller': { '@id': 'https://fastglobeit.de/#org' }
-                }
-              },
-              {
-                '@type': 'ListItem',
-                'position': 3,
-                'item': {
-                  '@type': 'Offer',
-                  '@id': 'https://fastglobeit.de/#offer-premium',
-                  'name': 'Premium',
-                  'priceCurrency': 'EUR',
-                  'price': '2000',
-                  'availability': 'https://schema.org/InStock',
-                  'category': 'Webdesign',
-                  'seller': { '@id': 'https://fastglobeit.de/#org' }
-                }
-              },
-              {
-                '@type': 'ListItem',
-                'position': 4,
-                'item': {
-                  '@type': 'Offer',
-                  '@id': 'https://fastglobeit.de/#offer-seo-pflege',
-                  'name': 'SEO & Pflege',
-                  'availability': 'https://schema.org/InStock',
-                  'category': 'SEO',
-                  'priceSpecification': {
-                    '@type': 'UnitPriceSpecification',
-                    'priceCurrency': 'EUR',
-                    'price': 150,
-                    'unitCode': 'MON'
-                  },
-                  'seller': { '@id': 'https://fastglobeit.de/#org' }
-                }
-              }
+              { '@type': 'ListItem', 'position': 1, 'item': { '@type': 'Offer', '@id': 'https://immowarto.de/#offer-hausaufnahme', 'name': 'Digitale Hausaufnahme (Gemeinschaftsflächen)', 'category': 'Matterport 3D-Scan' } },
+              { '@type': 'ListItem', 'position': 2, 'item': { '@type': 'Offer', '@id': 'https://immowarto.de/#offer-wohnungsaufnahme', 'name': 'Digitale Wohnungsaufnahme (einzeln buchbar)', 'category': 'Matterport 3D-Scan' } },
+              { '@type': 'ListItem', 'position': 3, 'item': { '@type': 'Offer', '@id': 'https://immowarto.de/#offer-mieter-komfort', 'name': 'Mieter-Komfort-Paket (virtuelle Besichtigungen)', 'category': 'Virtuelle Besichtigungen' } },
+              { '@type': 'ListItem', 'position': 4, 'item': { '@type': 'Offer', '@id': 'https://immowarto.de/#offer-vermietung-komplett', 'name': 'Vermietungs-Komplettpaket', 'category': 'Vermietungsmanagement' } }
             ]
           },
           {
             '@type': 'Service',
-            '@id': 'https://fastglobeit.de/#services',
-            'name': 'Webdesign & SEO',
-            'serviceType': 'Webdesign, SEO',
-            'provider': { '@id': 'https://fastglobeit.de/#org' },
+            '@id': 'https://immowarto.de/#services',
+            'name': 'Digitale Immobilien & Matterport 3D',
+            'serviceType': 'Matterport 3D-Scan, Digitale Hausaufnahme, Virtuelle Rundgänge',
+            'provider': { '@id': 'https://immowarto.de/#org' },
             'areaServed': 'Deutschland',
-            'hasOfferCatalog': { '@id': 'https://fastglobeit.de/#angebote' }
+            'hasOfferCatalog': { '@id': 'https://immowarto.de/#angebote' }
           }
         ]
       })
     }
   ]
 })
+
 
 </script>
 

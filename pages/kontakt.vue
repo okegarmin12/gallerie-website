@@ -5,41 +5,42 @@
       <v-row class="ma-0 align-center" style="min-height: 640px;">
         <v-col cols="12" md="7" class="d-flex justify-center align-center">
           <header class="hero-text">
-            <h1 class="fade-in delay-1">Kontakt – FastglobeIT</h1>
-            <h2 class="fade-in delay-2">Webentwicklung, SEO & Beratung aus NRW</h2>
+            <h1 class="fade-in delay-1">Kontakt – immowarto</h1>
+            <h2 class="fade-in delay-2">Matterport-3D, virtuelle Rundgänge & Beratung</h2>
             <p class="fade-in pt-5 delay-3">
               Kostenlose Erstberatung. Wir melden uns in der Regel <strong>innerhalb von 24&nbsp;Stunden</strong>.
             </p>
 
             <div class="mt-6 btn-row fade-in mt-5 delay-4">
-              <a class="btn btn-primary " style="font-size: 14px;" href="tel:+491786565122" aria-label="Jetzt anrufen">Anrufen: +49&nbsp;178&nbsp;6565122</a>
-              <a class="btn btn-secondary" href="mailto:fastglobeit@gmail.com" aria-label="E‑Mail senden">E‑Mail schreiben</a>
+              <a class="btn btn-primary" style="font-size: 14px;" href="tel:+491629741116" aria-label="Jetzt anrufen">Anrufen: +49 162 9741116</a>
+              <a class="btn btn-secondary" href="mailto:fastglobeit@gmail.com" aria-label="E-Mail senden">E-Mail schreiben</a>
             </div>
           </header>
         </v-col>
+
         <v-col cols="12" md="5" class="d-none d-sm-flex hide-on-mobile align-center justify-center">
           <NuxtImg
               class="fade-in delay-2"
               itemprop="image"
               src="/img/kontakt.webp"
-              alt="Kontakt – FastglobeIT Webagentur NRW"
+              alt="Kontakt – immowarto | Digitale Immobilien & Matterport-3D"
               width="560"
               height="560"
               loading="lazy"
-              title="Kontakt – FastglobeIT"
+              title="Kontakt – immowarto"
           />
         </v-col>
       </v-row>
     </section>
 
     <!-- INFOS KOMPAKT -->
-    <section class="section3  pt-5" aria-label="Kontaktinformationen" itemscope itemtype="https://schema.org/Organization">
+    <section class="section3 pt-5" aria-label="Kontaktinformationen" itemscope itemtype="https://schema.org/LocalBusiness">
       <v-row class="ma-0 justify-center">
         <v-col md="8" cols="12" class="d-flex flex-column gap-4">
           <div class="info-box fade-scroll delay-1">
             <h3 class="mb-2">So erreichen Sie uns</h3>
             <p class="mb-2">
-              <strong>FastglobeIT Franke/Graf GbR</strong><br>
+              <strong itemprop="name">immowarto</strong><br>
               <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
                 <span itemprop="streetAddress">Roggenkamp&nbsp;8</span>,
                 <span itemprop="postalCode">58093</span>
@@ -48,24 +49,23 @@
               </span>
             </p>
             <p class="mb-1">
-              <strong>Telefon:</strong> <a itemprop="telephone" href="tel:+491786565122">+49&nbsp;178&nbsp;6565122</a><br>
-              <strong>E‑Mail:</strong> <a itemprop="email" href="mailto:fastglobeit@gmail.com">fastglobeit@gmail.com</a>
+              <strong>Telefon:</strong> <a itemprop="telephone" href="tel:+49 162 9741116">+49 162 9741116</a><br>
+              <strong>E-Mail:</strong> <a itemprop="email" href="mailto:fastglobeit@gmail.com">fastglobeit@gmail.com</a>
             </p>
-            <p class="hint mt-2">Persönlich in <strong>Hagen</strong> & <strong>Dortmund</strong> – digital in ganz NRW/DE.</p>
           </div>
 
           <div class="info-grid">
             <div class="mini-card fade-scroll delay-2">
               <h4>Was wir klären</h4>
               <ul>
-                <li>Status quo & Ziele (Sichtbarkeit, Leads, Relaunch)</li>
-                <li>Leistungsumfang (Webdesign, SEO)</li>
-                <li>Budgetrahmen & Zeitplan</li>
+                <li>Objekttyp & Umfang (Hausaufnahme, Wohnungsaufnahme, Zusatzpakete)</li>
+                <li>Einsatzbereich (Vermietung, Dokumentation, Servicekoordination)</li>
+                <li>Zugänge/Termine, Budget & Zeitplan</li>
               </ul>
             </div>
             <div class="mini-card fade-scroll delay-3">
               <h4>Antwortzeit</h4>
-              <p>Werktags meist <strong>≤ 24&nbsp;h</strong>. Notieren Sie gern Ihre Wunschzeit.</p>
+              <p>Werktags meist <strong>≤ 24&nbsp;h</strong>. Nennen Sie gern Ihre Wunschzeit.</p>
             </div>
             <div class="mini-card fade-scroll delay-4">
               <h4>Datenschutz</h4>
@@ -77,20 +77,21 @@
     </section>
 
     <!-- FORMULAR -->
-    <section class="section3 contact-page  " aria-label="Kontaktformular">
+    <section class="section3 contact-page" aria-label="Kontaktformular">
       <v-row class="ma-0 justify-center">
         <v-col md="8" cols="12" class="center">
-          <h2 class="fs-40 fade-scroll delay-2">Kontaktieren Sie uns über unser Kontaktformular</h2>
-          <p class="mt-3 fs-20 fade-scroll delay-3">Wir antworten innerhalb kurzer Zeit. <br> Lassen Sie uns gerne vorab wissen worum es geht.</p>
+          <h2 class="fs-40 fade-scroll delay-2">Kontaktformular</h2>
+          <p class="mt-3 fs-20 fade-scroll delay-3">
+            Kurz Ihr Anliegen schildern – wir melden uns zeitnah zurück. <br>
+            Auf Wunsch direkt mit Terminvorschlag für den Scan.
+          </p>
         </v-col>
+
         <v-col md="8" cols="12" class="fade-scroll delay-2">
           <ContactForm />
         </v-col>
-
-
       </v-row>
     </section>
-
   </section>
 </template>
 
@@ -111,21 +112,32 @@ onMounted(() => {
 })
 
 useHead({
-  title: 'Kontakt | FastglobeIT – Webentwicklung, SEO & Beratung in NRW',
+  title: 'Kontakt | immowarto – Matterport-3D & virtuelle Rundgänge',
   htmlAttrs: { lang: 'de' },
   meta: [
-    { name: 'description', content: 'Kontakt zur Webagentur FastglobeIT: Webentwicklung, SEO & digitale Strategien aus Hagen/Dortmund. Kostenlose Erstberatung & schnelle Rückmeldung.' },
-    { name: 'keywords', content: 'Kontakt Webdesign Hagen, Kontakt SEO Dortmund, Webagentur NRW, kostenlose Erstberatung, digitale Strategie, FastglobeIT, Webentwicklung Kontakt' },
+    { name: 'description', content: 'Kontakt zu immowarto: Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge. Kostenlose Erstberatung & schnelle Rückmeldung.' },
+    { name: 'keywords', content: 'Kontakt Matterport, virtuelle Rundgänge, digitale Immobilienaufnahme, Hausaufnahme, Wohnungsaufnahme, Saarlnad' },
     { name: 'robots', content: 'index, follow' },
-    { name: 'author', content: 'FastglobeIT Franke/Graf GbR' },
-    { name: 'publisher', content: 'FastglobeIT Franke/Graf GbR' },
-    { property: 'og:title', content: 'Kontakt | FastglobeIT – Webentwicklung, SEO & Beratung' },
-    { property: 'og:description', content: 'Webentwicklung, SEO & digitale Beratung aus Hagen – jetzt kostenloses Erstgespräch anfragen.' },
+    { name: 'author', content: 'immowarto' },
+    { name: 'publisher', content: 'immowarto' },
+
+    // Open Graph
+    { property: 'og:title', content: 'Kontakt | immowarto – Matterport-3D & virtuelle Rundgänge' },
+    { property: 'og:description', content: 'Digitale Immobilienaufnahme mit Matterport. Kontaktieren Sie uns für eine unverbindliche Erstberatung.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://fastglobeit.de/kontakt' },
-    { property: 'og:image', content: 'https://fastglobeit.de/img/Logo.webp' }
+    { property: 'og:url', content: 'https://immowarto.de/kontakt' },
+    { property: 'og:image', content: 'https://immowarto.de/img/logo-immowarto.webp' },
+    { property: 'og:locale', content: 'de_DE' },
+
+    // Twitter
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: 'Kontakt | immowarto – Matterport-3D & virtuelle Rundgänge' },
+    { name: 'twitter:description', content: '3D-Scans, virtuelle Rundgänge und digitale Dokumentation – jetzt anfragen.' },
+    { name: 'twitter:image', content: 'https://immowarto.de/img/Logo.webp' }
   ],
-  link: [ { rel: 'canonical', href: 'https://fastglobeit.de/kontakt' } ],
+  link: [
+    { rel: 'canonical', href: 'https://immowarto.de/kontakt' }
+  ],
   script: [
     {
       type: 'application/ld+json',
@@ -133,21 +145,28 @@ useHead({
         '@context': 'https://schema.org',
         '@graph': [
           {
-            '@type': 'ContactPage',
-            '@id': 'https://fastglobeit.de/kontakt#page',
-            'name': 'Kontakt – FastglobeIT',
-            'url': 'https://fastglobeit.de/kontakt',
-            'inLanguage': 'de',
-            'isPartOf': { '@id': 'https://fastglobeit.de/#website' },
-            'about': { '@id': 'https://fastglobeit.de/#org' }
+            '@type': 'WebSite',
+            '@id': 'https://immowarto.de/#website',
+            'url': 'https://immowarto.de/',
+            'name': 'immowarto',
+            'inLanguage': 'de'
           },
           {
-            '@type': 'Organization',
-            '@id': 'https://fastglobeit.de/#org',
-            'name': 'FastglobeIT Franke/Graf GbR',
-            'url': 'https://fastglobeit.de/',
+            '@type': 'ContactPage',
+            '@id': 'https://immowarto.de/kontakt#page',
+            'name': 'Kontakt – immowarto',
+            'url': 'https://immowarto.de/kontakt',
+            'inLanguage': 'de',
+            'isPartOf': { '@id': 'https://immowarto.de/#website' },
+            'about': { '@id': 'https://immowarto.de/#org' }
+          },
+          {
+            '@type': 'LocalBusiness',
+            '@id': 'https://immowarto.de/#org',
+            'name': 'immowarto',
+            'url': 'https://immowarto.de/',
             'email': 'fastglobeit@gmail.com',
-            'telephone': '+491786565122',
+            'telephone': '++49 162 9741116',
             'address': {
               '@type': 'PostalAddress',
               'streetAddress': 'Roggenkamp 8',
@@ -161,7 +180,7 @@ useHead({
             ],
             'contactPoint': {
               '@type': 'ContactPoint',
-              'telephone': '+491786565122',
+              'telephone': '++491629741116',
               'contactType': 'customer service',
               'areaServed': 'DE',
               'availableLanguage': ['de']
@@ -214,4 +233,3 @@ useHead({
 @media (max-width: 1024px){ .info-grid{ grid-template-columns: 1fr; } }
 @media (max-width: 768px){ .btn-row{ justify-content:center; } }
 </style>
-

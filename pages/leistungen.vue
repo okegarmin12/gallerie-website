@@ -2,146 +2,121 @@
   <div class="section-leistungen" itemscope itemtype="https://schema.org/Service">
 
     <!-- Einleitung -->
-    <div class=" contact-page section1 ">
+    <div class="contact-page section1">
       <div style="padding-top: 100px" class="px-4">
-        <div class="desktop">
-        <br><br><br><br>
-        </div>
-        <h1 class="fs-40  center" style="color: #e6e4e4;" itemprop="name">
-          Unsere Leistungen für Ihren digitalen Erfolg
+        <div class="desktop"><br><br><br><br></div>
+        <h1 class="fs-40 center" style="color:#e6e4e4;" itemprop="name">
+          Leistungen – Digitale Immobilienaufnahmen mit Matterport
         </h1>
         <p class="fs-20 text-white center mt-5" itemprop="description">
-          Als Webdesign- und SEO-Agentur aus Hagen und Dortmund bieten wir kleinen und mittelständischen <br> Unternehmen in ganz NRW digitale Lösungen mit Strategie, Design und messbarem Mehrwert.
-          <br>
-          Hier finden Sie unsere Leistungen im Überblick.
+          Wir erfassen Gebäude mit präzisen 3D-Scans und erstellen interaktive, virtuelle Rundgänge. <br>
+          So reduzieren Sie Vor-Ort-Termine, dokumentieren Zustände nachvollziehbar <br>
+          und vereinfachen Abstimmungen zwischen Verwaltung, Eigentümern, Mietern und Dinstleistern.
         </p>
       </div>
     </div>
 
-
-    <!-- Webdesign -->
+    <!-- Leistung 1: Digitale Hausaufnahme -->
     <section class="leistung-block contact-page-white d-flex justify-center align-center section2" itemscope itemtype="https://schema.org/Service">
       <div>
-        <!-- Hauptüberschrift -->
-        <h2 class="fs-40 center a mt-10" itemprop="name">
-          Webdesign & Entwicklung
+        <h2 class="fs-40 center mt-10" itemprop="name">
+          Digitale Hausaufnahme
         </h2>
 
-        <!-- Einleitung -->
-        <p class="fs-23  center  mt-5" itemprop="description">
-          Wir entwickeln moderne, performante Websites – keine Templates, keine Baukästen, sondern individuell programmierte Lösungen,
-          <br> die zu Ihrer Marke und Ihren Zielen passen.
+        <p class="fs-23 center mt-5" itemprop="description">
+          Vollständige 3D-Erfassung der relevanten Gemeinschaftsbereiche als belastbare Grundlage <br>
+          für Verwaltung und Serviceeinsätze. Inklusive digitaler Beschriftung zentraler Punkte.
         </p>
 
-        <!-- h3: Zielgruppe -->
-        <h3 class="fs-32 center  mt-10">
-          Maßgeschneiderte Webentwicklung für Unternehmen mit Anspruch
-        </h3>
+        <h3 class="fs-32 center mt-10">Umfang & Nutzen</h3>
         <p class="fs-23 d-flex center align-center justify-center text-center mt-3">
-          Unsere Webprojekte richten sich an kleine und mittelständische Unternehmen, die mehr wollen als nur eine Online-Visitenkarte.
-          <br> Wir entwickeln vollständig eigenständige Websites – strategisch geplant, <br>
-          technisch durchdacht und optisch auf Ihre Zielgruppe zugeschnitten.
+          Erfasst werden u. a. Eingangsbereich, Treppenhaus, Keller, Technik-/Heizungsraum. <br>
+          Beschriftung wichtiger Elemente wie Haupt- und Stromzähler, APL, Heizungsanlage. <br>
+          Ergebnis: Weniger Begehungen, klare Zustandsdokumentation, transparente Kommunikation. <br>
         </p>
 
-        <!-- h3: Technik & SEO -->
-        <h3 class="fs-32 center mt-10">
-          Technische Exzellenz trifft auf smarte User Experience
-        </h3>
+        <h3 class="fs-32 center mt-10">Liefergegenstände</h3>
         <p class="fs-23 d-flex center align-center justify-center text-center mt-3">
-          Unsere Seiten basieren auf modernen Technologien wie Vue.js und Nuxt – dadurch sind sie besonders schnell,<br>
-          schlank und suchmaschinenfreundlich. Wir achten auf saubere semantische Struktur, minimale Ladezeiten und maximale Flexibilität
-          <br> ohne unnötige Plugins oder CMS-Ballast.
+          Teilen-Link zum 3D-Rundgang, Markierungen/Labels, Export von Schnappschüssen (bei Bedarf), <br>
+          optional Grundriss-Ableitungen und einfache Rechtevergabe für interne/externe Teams.
         </p>
 
-        <!-- Bulletpoints -->
         <div class="d-flex justify-center mt-5">
           <ul class="mt-3">
-            <li class="fs-22">Individuell programmiertes Design – kein Theme, kein Baukasten</li>
-            <li class="fs-22">Optimiert für alle Geräte (responsiv & mobilfreundlich)</li>
-            <li class="fs-22">Technische SEO & Core Web Vitals von Anfang an mitgedacht</li>
-            <li class="fs-22">Barrierearme, DSGVO-konforme Umsetzung mit klarer Struktur</li>
-            <li class="fs-22">100 % erweiterbar – keine Systemabhängigkeit, keine Einschränkungen</li>
+            <li class="fs-22">Matterport-3D-Aufnahme der Gemeinschaftsflächen</li>
+            <li class="fs-22">Digitale Beschriftungen/POIs (Zähler, Anlagen, Zugänge)</li>
+            <li class="fs-22">Teilen-Link & Zugriff für Dienstleister</li>
+            <li class="fs-22">Nachvollziehbare Zustandsdokumentation</li>
+            <li class="fs-22">Optionale Floorplan-/Snapshot-Exporte</li>
           </ul>
-        </div>
-
-        <!-- CTA innerhalb der Section -->
-        <div class="text-center mt-10">
-          <p class="fs-23 center">
-            Sie suchen kein Baukastensystem, sondern eine durchdachte, professionelle Website mit echter Wirkung? <br>
-            Dann lassen Sie uns darüber sprechen – oder werfen Sie vorab einen Blick in unseren
-
-              Blog, <br> in dem wir regelmäßig über moderne Webentwicklung mit Nuxt, Vue und SEO schreiben.
-          </p>
-          <div class="d-flex justify-center">
-
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- SEO -->
-    <section class="section3 d-flex align-center contact-page-reverse" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/Service">
+    <!-- Leistung 2: Digitale Wohnungsaufnahme -->
+    <section class="section3 d-flex align-center contact-page-reverse" itemscope itemtype="https://schema.org/Service">
       <v-row style="width: 100%;" class="ma-0 align-center">
-        <v-col  cols="12" class="d-flex align-center" md="12">
+        <v-col cols="12" class="d-flex align-center" md="12">
           <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
             <v-col md="6" cols="12" class="d-flex justify-center">
               <div>
-                <h2  class="center  delay-2 fs-30">
-                  Suchmaschinen - Optimierung <br> (SEO)
+                <h2 class="center fs-30">
+                  Digitale Wohnungsaufnahme (einzeln buchbar)
                 </h2>
                 <p class="fs-23 mt-5" itemprop="description">
-                  Eine gute Website bringt wenig, wenn sie nicht gefunden wird. <br>
-                   Deshalb bieten wir Ihnen umfassende SEO-Maßnahmen –
-                  <br>
-                  lokal, technisch und inhaltlich. So erreichen Sie genau die Kunden, <br> die wirklich nach Ihnen suchen.
+                  Realistische 3D-Rundgänge einzelner Einheiten <br>
+                  ideal für Vermietung, Übergaben, Abnahmen und <br>
+                  Abstimmungen mit Eigentümern oder Handwerkern <br>
+                  ohne Vor-Ort-Termin.
                 </p>
-                <div class="">
+                <div>
                   <ul class="mt-3">
-                    <li class="fs-22">SEO-Audit & Keyword-Analyse</li>
-                    <li class="fs-22">OnPage-Optimierung (Texte, Struktur, Meta-Daten)</li>
-                    <li class="fs-22">Technische Optimierung (Core Web Vitals, Indexierung)</li>
-                    <li class="fs-22">Lokale Sichtbarkeit für Google Maps & Umgebung</li>
+                    <li class="fs-22">Exakte Darstellung von Zustand & Ausstattung</li>
+                    <li class="fs-22">Vorbereitung virtueller Besichtigungen</li>
+                    <li class="fs-22">Gezielte Klärung von Fragen vor Ort-Einsätzen</li>
+                    <li class="fs-22">Teilen-Link & optional passwortgeschützt</li>
                   </ul>
-                  </div>
+                </div>
               </div>
             </v-col>
-            <v-col md="6" cols="12" class=" desktop  ">
-              <div class="image-wrapper ">
+
+            <!-- Bilder (Pfade beibehalten, Alt/Title angepasst) -->
+            <v-col md="6" cols="12" class="desktop">
+              <div class="image-wrapper">
                 <NuxtImg
-                    class="  image-desktop"
+                    class="image-desktop"
                     src="/img/seobild.webp"
-                    alt="Webdesign Desktop"
+                    alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Desktop)"
                     width="720"
                     height="390"
                     loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
+                    title="Wohnungsaufnahme – Matterport 3D"
                 />
               </div>
             </v-col>
             <v-col md="6" cols="12" class="image-stack mobile hide-on-mobile">
-              <div class="image-wrapper ">
+              <div class="image-wrapper">
                 <NuxtImg
-                    class="  image-desktop"
+                    class="image-desktop"
                     src="/img/seobildmobile.webp"
-                    alt="Webdesign Desktop"
+                    alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Mobile)"
                     width="315"
                     height="195"
                     loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
+                    title="Wohnungsaufnahme – Matterport 3D"
                 />
               </div>
             </v-col>
             <v-col md="6" cols="12" class="image-stack tablet hide-on-mobile">
-              <div class="image-wrapper ">
+              <div class="image-wrapper">
                 <NuxtImg
-                    class="  image-desktop"
+                    class="image-desktop"
                     src="/img/seobild.webp"
-                    alt="Webdesign Desktop"
+                    alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Tablet)"
                     width="540"
                     height="292"
                     loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
+                    title="Wohnungsaufnahme – Matterport 3D"
                 />
               </div>
             </v-col>
@@ -150,70 +125,72 @@
       </v-row>
     </section>
 
-    <section class="section3 d-flex align-center contact-page-black" itemscope aria-label="Blog-Funktion" itemtype="https://schema.org/Service">
+    <!-- Zusatzpakete -->
+    <section class="section3 d-flex align-center contact-page-black" itemscope itemtype="https://schema.org/Service">
       <v-row style="width: 100%;" class="ma-0 align-center">
         <v-col cols="12" class="d-flex align-center" md="12">
-          <v-row style="width: 100%; height: 100%" class="ma-0 justify-center ">
+          <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
 
+            <!-- Bilderseite (Pfade beibehalten) -->
             <v-col md="6" cols="12" class="image-stack desktop">
-              <div class="image-wrapper ">
+              <div class="image-wrapper">
                 <NuxtImg
-                    class="  image-desktop"
+                    class="image-desktop"
                     src="/img/blogbild.webp"
-                    alt="Webdesign Desktop"
+                    alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse rund um Vermietung"
                     width="720"
                     height="480"
                     loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
+                    title="Zusatzpakete – Virtuelle Prozesse"
                 />
               </div>
             </v-col>
-            <v-col md="6" cols="12" class="image-stack  tablet">
-              <div class="image-wrapper ">
+            <v-col md="6" cols="12" class="image-stack tablet">
+              <div class="image-wrapper">
                 <NuxtImg
-                    class="  image-desktop"
+                    class="image-desktop"
                     src="/img/blogbild.webp"
-                    alt="Webdesign Desktop"
+                    alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse (Tablet)"
                     width="540"
                     height="330"
                     loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
-                />
-              </div>
-            </v-col> <v-col md="6" cols="12" class="image-stack  mobile">
-              <div class="image-wrapper ">
-                <NuxtImg
-                    class="image-desktop"
-                    src="/img/blogmobile.webp"
-                    alt="Webdesign Desktop"
-                    width="330"
-                    height="220"
-                    loading="lazy"
-                    title="Webdesign Desktop FastglobeIT"
+                    title="Zusatzpakete – Virtuelle Prozesse"
                 />
               </div>
             </v-col>
+            <v-col md="6" cols="12" class="image-stack mobile">
+              <div class="image-wrapper">
+                <NuxtImg
+                    class="image-desktop"
+                    src="/img/blogmobile.webp"
+                    alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse (Mobile)"
+                    width="330"
+                    height="220"
+                    loading="lazy"
+                    title="Zusatzpakete – Virtuelle Prozesse"
+                />
+              </div>
+            </v-col>
+
+            <!-- Textseite -->
             <v-col md="6" cols="12" class="d-flex justify-center">
-              <div>
-                <h2 class=" center text-white fs-45">
-                  Dynamisches Blog-System <br> mit SEO-Struktur
+              <div >
+                <h2 style="color: #000;" class="center text-white fs-45">
+                  Zubuchbare Zusatzpakete
                 </h2>
-                <p class="fs-26 center mt-5 text-white" itemprop="description">
-                  Mit unserem selbstentwickelten Blog-System können Sie Inhalte <br>
-                  nicht nur veröffentlichen, sondern strategisch für Google aufbereiten – <br>
-                  ganz ohne technisches Vorwissen. Jede Seite wird automatisch <br>
-                  suchmaschinenfreundlich generiert – individuell, performant <br>
-                  und kinderleicht zu bedienen.
+                <p style="color: #000;" class="fs-26 center mt-5 text-white" itemprop="description">
+                  Ergänzende Services, die Ihre Prozesse abrunden und den Aufwand im Tagesgeschäft weiter reduzieren.
                 </p>
                 <div>
-                  <ul class="mt-5 text-white">
-                    <li class="fs-22">Erstellung eigener Blogartikel in wenigen Schritten</li>
-                    <li class="fs-22">Freie URL-Vergabe, Meta-Beschreibung und Keywords</li>
-                    <li class="fs-22">Strukturierte Felder für Titel, Zwischenüberschriften und Inhalte</li>
-                    <li class="fs-22">Automatische Seiten-Generierung mit semantischem HTML</li>
-                    <li class="fs-22">Autor:in und Veröffentlichungsdatum frei wählbar</li>
-                    <li class="fs-22">Interne und externe Verlinkungen möglich</li>
-                    <li class="fs-22">Intuitive Bedienoberfläche – direkt im CMS integriert</li>
+                  <ul style="color: #000;" class="mt-5 text-white">
+                    <li class="fs-22"><strong>Mieter-Komfort-Paket:</strong> Virtuelle Besichtigungen für Interessenten,<br>
+                      strukturierte Abfrage relevanter Angaben (Checkliste), effiziente Vorauswahl.</li>
+                    <br>
+                    <li class="fs-22"><strong>Vermietungs-Komplettpaket:</strong> Organisation & Durchführung der virtuellen<br>
+                      Besichtigungen, Vorbereitung der Übergabe inkl. Zustandsdokumentation.</li>
+                    <br>
+                    <li class="fs-22"><strong>Daten-/Zugriffsmanagement:</strong> Rechtevergabe, Passwortschutz, geteilte Links
+                      <br> für Dienstleister & Eigentümer.</li>
                   </ul>
                 </div>
               </div>
@@ -228,101 +205,85 @@
     <section class="leistung-block section4 d-flex justify-center align-center contact-page-black" itemscope itemtype="https://schema.org/Service">
       <div>
         <h2 class="fs-33 center text-white mt-10" itemprop="name">
-          Wartung, Pflege & Weiterentwicklung
+          Aktualisierung, Pflege & Rescans
         </h2>
-        <p class="fs-23 text-white center  mt-5" itemprop="description">
-          Wir lassen Sie nach dem Launch nicht allein. Unsere monatlichen Pflegepakete halten Ihre Website sicher, aktuell
-          <br>
-          und leistungsfähig – inklusive technischer Überwachung, Updates und Wunschänderungen.
+        <p class="fs-23 text-white center mt-5" itemprop="description">
+          Ob Modernisierung, Umbau oder Mieterwechsel: Wir aktualisieren Ihre digitalen Rundgänge, <br>
+          erweitern Beschriftungen und halten Links/Lizenzen aktuell für eine verlässliche, langfristige Dokumentation.
         </p>
         <div class="d-flex text-white justify-center align-center">
           <ul class="mt-3">
-            <li class="fs-22">Monatliche Sicherheitsupdates & Backups</li>
-            <li class="fs-22">Kleinere Layout-Anpassungen & Textergänzungen</li>
-            <li class="fs-22">Performance-Monitoring & Ladezeitenoptimierung</li>
-            <li class="fs-22">Monatlicher Report & SEO-Feinjustierung</li>
+            <li class="fs-22">Rescans & Ergänzungen (z. B. neue POIs)</li>
+            <li class="fs-22">Export/Archiv-Snapshots auf Wunsch</li>
+            <li class="fs-22">Zugriffs-/Rechtemanagement & Support</li>
+            <li class="fs-22">Optionale jährliche Aktualisierungszyklen</li>
           </ul>
-      </div>
+        </div>
       </div>
     </section>
 
-    <!-- Lokal -->
+    <!-- Region -->
     <section class="leistung-block section5 contact-page d-flex justify-center align-center" itemscope itemtype="https://schema.org/Service">
       <div>
-        <h2 class="fs-33 center  mt-10" style="color: #dddddd" itemprop="name">
-          Webdesign & SEO in Hagen, Dortmund & NRW
+        <h2 class="fs-33 center mt-10" style="color:#dddddd" itemprop="name">
+          Einsatzgebiet: Saarland & deutschlandweit
         </h2>
-        <p style="color: #dddddd" class="fs-23 center mt-5" itemprop="description">
-          Wir kennen den regionalen Markt. Ob Sie als Handwerksbetrieb in Dortmund, Dienstleister in Hagen oder KMU in ganz NRW
-          <br>
-          unterwegs sind – wir entwickeln Lösungen, die Ihre Zielgruppe wirklich ansprechen. Mit lokalem SEO, passenden Texten
-          <br>
-          und Design, das Vertrauen schafft.
+        <p style="color:#dddddd" class="fs-23 center mt-5" itemprop="description">
+          Auf Anfrage in ganz Saarland und deutschlandweit. <br>
+          Wir planen pragmatisch, arbeiten terminfest und liefern Ergebnisse, die im Alltag sofort nutzbar sind.
         </p>
       </div>
     </section>
 
     <!-- CTA -->
-    <div class="text-center pb-5  mt-10">
-      <h3 class="fs-32 center">
-        Lassen Sie uns gemeinsam starten!
-      </h3>
+    <div class="text-center pb-5 mt-10">
+      <h3 class="fs-32 center">Lassen Sie uns gemeinsam starten!</h3>
       <p class="fs-24 center mt-3">
-        Vereinbaren Sie jetzt eine kostenlose Erstberatung – telefonisch, digital oder vor Ort in Hagen oder Dortmund.
+        Vereinbaren Sie jetzt eine kostenlose Erstberatung – telefonisch, digital oder vor Ort.
       </p>
-      <div class="d-flex justify-center ">
-        <NuxtLink class="btn mt-4 " to="/kontakt" title="Jetzt beraten lassen">
-          Jetzt kostenlose Beraten
+      <div class="d-flex justify-center">
+        <NuxtLink class="btn mt-4" to="/kontakt" title="Jetzt beraten lassen">
+          Kostenlos beraten lassen
         </NuxtLink>
       </div>
     </div>
   </div>
 </template>
 
-
 <script setup lang="ts">
 useHead({
-  title: 'Leistungen – Webdesign & SEO in NRW | FastglobeIT',
+  title: 'Leistungen – Matterport 3D & virtuelle Rundgänge | immowarto',
   htmlAttrs: { lang: 'de' },
   meta: [
     {
       name: 'description',
-      content: 'Webdesign, Entwicklung, SEO, dynamisches Blog-System sowie Wartung & Pflege Leistungen für KMU, Dortmund und ganz NRW. Strategisch, performant, messbar.'
+      content: 'Digitale Hausaufnahme, Wohnungsaufnahme, Zusatzpakete (virtuelle Besichtigungen) sowie Pflege & Rescans. Matterport-3D für effiziente, transparente Immobilienprozesse.'
     },
-    { name: 'keywords', content: 'Leistungen, Webdesign NRW, SEO Agentur, Nuxt, Vue, Website Entwicklung, Technische SEO, Wartung, Pflege, Hagen, Dortmund' },
-    { name: 'author', content: 'FastglobeIT Franke/Graf GbR' },
-    { name: 'publisher', content: 'FastglobeIT Franke/Graf GbR' },
+    { name: 'keywords', content: 'Matterport 3D Scan, Digitale Hausaufnahme, Digitale Wohnungsaufnahme, Virtuelle Rundgänge, Vermietung digital, Saarland, Hagen, Dortmund' },
+    { name: 'author', content: 'immowarto' },
+    { name: 'publisher', content: 'immowarto' },
     { name: 'robots', content: 'index, follow' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
 
     // Open Graph
-    { property: 'og:title', content: 'Leistungen – Webdesign & SEO in NRW | FastglobeIT' },
-    { property: 'og:description', content: 'Webdesign & SEO für KMU in Hagen, Dortmund & NRW: Strategie, Performance und messbare Ergebnisse.' },
+    { property: 'og:title', content: 'Leistungen – Matterport 3D & virtuelle Rundgänge | immowarto' },
+    { property: 'og:description', content: 'Digitale Immobilienaufnahmen mit Matterport: Hausaufnahme, Wohnungsaufnahme, Zusatzpakete, Pflege & Rescans.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://fastglobeit.de/leistungen' },
-    { property: 'og:image', content: 'https://fastglobeit.de/img/Logo.webp' },
-    { property: 'og:site_name', content: 'FastglobeIT' },
+    { property: 'og:url', content: 'https://immowarto.de/leistungen' },
+    { property: 'og:image', content: 'https://immowarto.de/img/logo-immowarto.webp' },
+    { property: 'og:site_name', content: 'immowarto' },
     { property: 'og:locale', content: 'de_DE' },
 
     // Twitter
     { name: 'twitter:card', content: 'summary_large_image' },
-    { name: 'twitter:title', content: 'Leistungen – Webdesign & SEO in NRW | FastglobeIT' },
-    { name: 'twitter:description', content: 'Strategisches Webdesign, SEO, Blog-System sowie Wartung & Pflege für Unternehmen in NRW.' },
-    { name: 'twitter:image', content: 'https://fastglobeit.de/img/og-image.webp' }
-    // Optional: { name: 'twitter:site', content: '@DeinHandle' }
+    { name: 'twitter:title', content: 'Leistungen – Matterport 3D & virtuelle Rundgänge | immowarto' },
+    { name: 'twitter:description', content: 'Digitale Haus- & Wohnungsaufnahmen, Zusatzpakete und Pflege/Rescans – effizient & transparent.' },
+    { name: 'twitter:image', content: 'https://immowarto.de/img/logo-immowarto.webp' }
   ],
   link: [
-    { rel: 'canonical', href: 'https://fastglobeit.de/leistungen' },
-    { rel: 'alternate', hreflang: 'de-DE', href: 'https://fastglobeit.de/leistungen' },
-
-    // Preload eines großen, sichtbaren Bilds dieser Seite (falls LCP)
-    // Passe den Pfad an das tatsächliche Hero-/Key-Bild dieser Seite an:
+    { rel: 'canonical', href: 'https://immowarto.de/leistungen' },
+    { rel: 'alternate', hreflang: 'de-DE', href: 'https://immowarto.de/leistungen' },
     { rel: 'preload', as: 'image', href: '/img/mpudesktop.webp' }
-    // Optional, falls lokal gehostete Webfonts:
-    // { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/Inter-Variable.woff2', crossorigin: '' }
-    // Optional preconnects zu externen CDNs:
-    // { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-    // { rel: 'preconnect', href: 'https://fonts.googleapis.com' }
   ],
   script: [
     {
@@ -332,127 +293,98 @@ useHead({
         '@graph': [
           {
             '@type': 'LocalBusiness',
-            '@id': 'https://fastglobeit.de/#org',
-            name: 'FastglobeIT Franke/Graf GbR',
-            url: 'https://fastglobeit.de/',
-            logo: 'https://fastglobeit.de/img/og-image.webp',
-            image: 'https://fastglobeit.de/img/og-image.webp',
-            email: 'fastglobeit@gmail.com',
-            address: {
+            '@id': 'https://immowarto.de/#org',
+            'name': 'immowarto',
+            'url': 'https://immowarto.de/',
+            'logo': 'https://immowarto.de/img/logo-immowarto.webp',
+            'image': 'https://immowarto.de/img/logo-immowarto.webp',
+            'email': 'fastglobeit@gmail.com',
+            'telephone': '+491786565122',
+            'address': {
               '@type': 'PostalAddress',
-              streetAddress: 'Roggenkamp 8',
-              postalCode: '58093',
-              addressLocality: 'Hagen',
-              addressCountry: 'DE'
+              'streetAddress': 'Roggenkamp 8',
+              'postalCode': '58093',
+              'addressLocality': 'Hagen',
+              'addressCountry': 'DE'
             },
-            areaServed: [
-              { '@type': 'AdministrativeArea', name: 'Nordrhein-Westfalen' },
-              { '@type': 'Country', name: 'Deutschland' }
+            'areaServed': [
+              { '@type': 'AdministrativeArea', 'name': 'Nordrhein-Westfalen' },
+              { '@type': 'Country', 'name': 'Deutschland' }
             ]
           },
           {
             '@type': 'WebSite',
-            '@id': 'https://fastglobeit.de/#website',
-            url: 'https://fastglobeit.de/',
-            name: 'FastglobeIT',
-            publisher: { '@id': 'https://fastglobeit.de/#org' },
-            inLanguage: 'de',
-            potentialAction: {
+            '@id': 'https://immowarto.de/#website',
+            'url': 'https://immowarto.de/',
+            'name': 'immowarto',
+            'publisher': { '@id': 'https://immowarto.de/#org' },
+            'inLanguage': 'de',
+            'potentialAction': {
               '@type': 'SearchAction',
-              target: 'https://fastglobeit.de/suche?q={search_term_string}',
+              'target': 'https://immowarto.de/suche?q={search_term_string}',
               'query-input': 'required name=search_term_string'
             }
           },
           {
             '@type': 'WebPage',
-            '@id': 'https://fastglobeit.de/leistungen#webpage',
-            url: 'https://fastglobeit.de/leistungen',
-            name: 'Leistungen – Webdesign & SEO in NRW | FastglobeIT',
-            isPartOf: { '@id': 'https://fastglobeit.de/#website' },
-            inLanguage: 'de',
-            about: { '@id': 'https://fastglobeit.de/#org' },
-            primaryImageOfPage: {
+            '@id': 'https://immowarto.de/leistungen#webpage',
+            'url': 'https://immowarto.de/leistungen',
+            'name': 'Leistungen – Matterport 3D & virtuelle Rundgänge | immowarto',
+            'isPartOf': { '@id': 'https://immowarto.de/#website' },
+            'inLanguage': 'de',
+            'about': { '@id': 'https://immowarto.de/#org' },
+            'primaryImageOfPage': {
               '@type': 'ImageObject',
-              contentUrl: 'https://fastglobeit.de/img/Logo.webp'
+              'contentUrl': 'https://immowarto.de/img/logo-immowarto.webp'
             },
-            publisher: { '@id': 'https://fastglobeit.de/#org' }
+            'publisher': { '@id': 'https://immowarto.de/#org' }
           },
 
-          // Services dieser Seite
+          /* Services auf dieser Seite */
           {
             '@type': 'Service',
-            '@id': 'https://fastglobeit.de/leistungen#service-webdesign',
-            name: 'Webdesign & Entwicklung',
-            serviceType: 'Webdesign, Webentwicklung',
-            description:
-                'Individuell programmierte, performante Websites ohne Baukasten – responsiv, barrierearm, DSGVO-konform und SEO-fundiert.',
-            provider: { '@id': 'https://fastglobeit.de/#org' },
-            areaServed: 'Deutschland'
+            '@id': 'https://immowarto.de/leistungen#service-hausaufnahme',
+            'name': 'Digitale Hausaufnahme (Gemeinschaftsflächen)',
+            'serviceType': 'Matterport 3D-Scan',
+            'description': '3D-Erfassung von Eingangsbereich, Treppenhaus, Keller, Technik/Heizung inkl. Labels/POIs.',
+            'provider': { '@id': 'https://immowarto.de/#org' },
+            'areaServed': 'Deutschland'
           },
           {
             '@type': 'Service',
-            '@id': 'https://fastglobeit.de/leistungen#service-seo',
-            name: 'Suchmaschinenoptimierung (SEO)',
-            serviceType: 'SEO',
-            description:
-                'SEO-Audits, Keyword-Analysen, OnPage-Optimierung, technische SEO (Core Web Vitals, Indexierung) und lokale Sichtbarkeit.',
-            provider: { '@id': 'https://fastglobeit.de/#org' },
-            areaServed: 'Deutschland'
+            '@id': 'https://immowarto.de/leistungen#service-wohnungsaufnahme',
+            'name': 'Digitale Wohnungsaufnahme (einzeln buchbar)',
+            'serviceType': 'Matterport 3D-Scan',
+            'description': '3D-Rundgänge einzelner Einheiten – Vermietung, Übergaben, Abnahmen, Abstimmungen.',
+            'provider': { '@id': 'https://immowarto.de/#org' },
+            'areaServed': 'Deutschland'
           },
           {
             '@type': 'Service',
-            '@id': 'https://fastglobeit.de/leistungen#service-blogsystem',
-            name: 'Dynamisches Blog-System mit SEO-Struktur',
-            serviceType: 'Content Management / Blog',
-            description:
-                'Eigenes Blog-System mit strukturierter Eingabe, sprechenden URLs, Meta-Daten und semantischer HTML-Generierung.',
-            provider: { '@id': 'https://fastglobeit.de/#org' },
-            areaServed: 'Deutschland'
+            '@id': 'https://immowarto.de/leistungen#service-zusatzpakete',
+            'name': 'Zusatzpakete (Virtuelle Besichtigungen, Vermietung)',
+            'serviceType': 'Virtuelle Prozesse',
+            'description': 'Mieter-Komfort-Paket und Vermietungs-Komplettpaket inkl. Organisation, Checklisten & Doku.',
+            'provider': { '@id': 'https://immowarto.de/#org' },
+            'areaServed': 'Deutschland'
           },
           {
             '@type': 'Service',
-            '@id': 'https://fastglobeit.de/leistungen#service-wartung',
-            name: 'Wartung, Pflege & Weiterentwicklung',
-            serviceType: 'Wartung & Pflege',
-            description:
-                'Monatliche Sicherheitsupdates, Backups, kleinere Anpassungen, Performance-Monitoring und SEO-Feinjustierung.',
-            provider: { '@id': 'https://fastglobeit.de/#org' },
-            areaServed: 'Deutschland'
-          },
-          {
-            '@type': 'Service',
-            '@id': 'https://fastglobeit.de/leistungen#service-lokal',
-            name: 'Webdesign & SEO in Hagen, Dortmund & NRW',
-            serviceType: 'Lokales Webdesign & SEO',
-            description:
-                'Regionale Lösungen mit lokalem SEO, passenden Texten und zielgruppenorientiertem Design für Unternehmen in NRW.',
-            provider: { '@id': 'https://fastglobeit.de/#org' },
-            areaServed: [
-              'Hagen',
-              'Dortmund',
-              'Nordrhein-Westfalen',
-              'Deutschland'
-            ]
+            '@id': 'https://immowarto.de/leistungen#service-pflege',
+            'name': 'Aktualisierung, Pflege & Rescans',
+            'serviceType': 'Service & Support',
+            'description': 'Rescans, Label-Erweiterungen, Exporte sowie Zugriffs-/Rechtemanagement.',
+            'provider': { '@id': 'https://immowarto.de/#org' },
+            'areaServed': 'Deutschland'
           },
 
-          // Breadcrumbs
+          /* Breadcrumbs */
           {
             '@type': 'BreadcrumbList',
-            '@id': 'https://fastglobeit.de/leistungen#breadcrumbs',
-            itemListElement: [
-              {
-                '@type': 'ListItem',
-                position: 1,
-                item: { '@id': 'https://fastglobeit.de/', name: 'Startseite' }
-              },
-              {
-                '@type': 'ListItem',
-                position: 2,
-                item: {
-                  '@id': 'https://fastglobeit.de/leistungen',
-                  name: 'Leistungen'
-                }
-              }
+            '@id': 'https://immowarto.de/leistungen#breadcrumbs',
+            'itemListElement': [
+              { '@type': 'ListItem', 'position': 1, 'item': { '@id': 'https://immowarto.de/', 'name': 'Startseite' } },
+              { '@type': 'ListItem', 'position': 2, 'item': { '@id': 'https://immowarto.de/leistungen', 'name': 'Leistungen' } }
             ]
           }
         ]
@@ -460,19 +392,23 @@ useHead({
     }
   ]
 })
-
 </script>
 
-
 <style scoped>
-.desktop {
-  display: none !important;
+.desktop { display: none !important; }
+@media (min-width:1264px){ .desktop { display: initial !important; } }
+
+.center { text-align:center; }
+
+.image-wrapper { position:relative; }
+.image-desktop{
+  border:#969262 3px solid;
+  border-radius:20px;
 }
 
-@media (min-width: 1264px) {
-  .desktop {
-    display: initial !important;
-  }
-}
-
+.section1{ background-color:black; box-shadow:4px 4px 8px black; }
+.section2{ background:#fff; }
+.section3{ background:#fff; }
+.section4{ background:#000; padding:40px 0; }
+.section5{ background:#1a1a1a; padding:40px 0; }
 </style>
