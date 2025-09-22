@@ -18,8 +18,6 @@
             </div>
           </header>
         </v-col>
-
-
       </v-row>
     </section>
 

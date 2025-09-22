@@ -229,13 +229,13 @@
     </section>
 
     <!-- Region -->
-    <section class="leistung-block section5 contact-page d-flex justify-center align-center" itemscope itemtype="https://schema.org/Service">
+    <section class="leistung-block section5 contact-page hero1-background d-flex justify-center align-center" itemscope itemtype="https://schema.org/Service">
       <div>
-        <h2 class="fs-33 center mt-10" style="color:#dddddd" itemprop="name">
+        <h2 class="fs-33 center mt-10" style="color:#ffffff" itemprop="name">
           Einsatzgebiet: Saarland und Reihnland-Pfalz
         </h2>
         <p style="color:#dddddd" class="fs-23 center mt-5" itemprop="description">
-          Auf Anfrage in ganz Saarland udn Reihnland-Pfalz. <br>
+          Auf Anfrage im gesamten Saarland und in Rheinland-Pfalz. <br>
           Wir planen pragmatisch, arbeiten terminfest und liefern Ergebnisse, die im Alltag sofort nutzbar sind.
         </p>
       </div>
@@ -416,7 +416,7 @@ useHead({
 .section2{ background:#fff; }
 .section3{ background:#fff; }
 .section4{ background:#000; padding:40px 0; }
-.section5{ background:#1a1a1a; padding:40px 0; }
+.section5{ background: #3c3c3c; padding:40px 0; }
 .hero-background::before {
   content: "";
   position: absolute;
@@ -426,5 +426,12 @@ useHead({
   height: 100%;
   background: rgba(0, 0, 0, 0.4); /* dunkler Overlay */
 }
+.hero1-background {
+  background-image: url('/img/bgLeistungen.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 
+  position: relative;
+}
 </style>
