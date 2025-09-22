@@ -5,11 +5,11 @@
       <v-col class="d-flex align-center" lg="3"  cols="6" sm="3">
         <NuxtLink to="/" title="Zur Startseite">
           <NuxtImg
-              src="/img/Logo.webp"
+              src="/img/Logo.png"
               alt="FastglobeIT Agentur für Webentwicklung, SEO und Performance"
               class="ml-5 mt-3"
               width="200"
-              height="65"
+              height="90"
               title="FastglobeIT Agentur für Webentwicklung, SEO und Performance"
           />
         </NuxtLink>

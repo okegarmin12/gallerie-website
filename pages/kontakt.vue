@@ -1,8 +1,9 @@
 <template>
   <section class="">
     <!-- HERO -->
-    <section class="section1" itemscope aria-label="Kontakt – Hero" itemtype="https://schema.org/ContactPage">
-      <v-row class="ma-0 align-center" style="min-height: 640px;">
+
+    <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
+      <v-row style="width: 100%; height: 900px" class="ma-0">
         <v-col cols="12" md="7" class="d-flex justify-center align-center">
           <header class="hero-text">
             <h1 class="fade-in delay-1">Kontakt – immowarto</h1>
@@ -13,25 +14,15 @@
 
             <div class="mt-6 btn-row fade-in mt-5 delay-4">
               <a class="btn btn-primary" style="font-size: 14px;" href="tel:+491629741116" aria-label="Jetzt anrufen">Anrufen: +49 162 9741116</a>
-              <a class="btn btn-secondary" href="mailto:fastglobeit@gmail.com" aria-label="E-Mail senden">E-Mail schreiben</a>
+              <a class="btn btn-secondary" href="mailto:info@immowarte.de" aria-label="E-Mail senden">E-Mail schreiben</a>
             </div>
           </header>
         </v-col>
 
-        <v-col cols="12" md="5" class="d-none d-sm-flex hide-on-mobile align-center justify-center">
-          <NuxtImg
-              class="fade-in delay-2"
-              itemprop="image"
-              src="/img/kontakt.webp"
-              alt="Kontakt – immowarto | Digitale Immobilien & Matterport-3D"
-              width="560"
-              height="560"
-              loading="lazy"
-              title="Kontakt – immowarto"
-          />
-        </v-col>
+
       </v-row>
     </section>
+
 
     <!-- INFOS KOMPAKT -->
     <section class="section3 pt-5" aria-label="Kontaktinformationen" itemscope itemtype="https://schema.org/LocalBusiness">
@@ -40,7 +31,7 @@
           <div class="info-box fade-scroll delay-1">
             <h3 class="mb-2">So erreichen Sie uns</h3>
             <p class="mb-2">
-              <strong itemprop="name">immowarto</strong><br>
+              <strong itemprop="name">immoWarto</strong><br>
               <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
                 <span itemprop="streetAddress">Roggenkamp&nbsp;8</span>,
                 <span itemprop="postalCode">58093</span>
@@ -50,7 +41,7 @@
             </p>
             <p class="mb-1">
               <strong>Telefon:</strong> <a itemprop="telephone" href="tel:+49 162 9741116">+49 162 9741116</a><br>
-              <strong>E-Mail:</strong> <a itemprop="email" href="mailto:fastglobeit@gmail.com">fastglobeit@gmail.com</a>
+              <strong>E-Mail:</strong> <a itemprop="email" href="mailto:info@immowarte.de">info@immowarte.de</a>
             </p>
           </div>
 
@@ -165,7 +156,7 @@ useHead({
             '@id': 'https://immowarto.de/#org',
             'name': 'immowarto',
             'url': 'https://immowarto.de/',
-            'email': 'fastglobeit@gmail.com',
+            'email': 'info@immowarte.de',
             'telephone': '++49 162 9741116',
             'address': {
               '@type': 'PostalAddress',

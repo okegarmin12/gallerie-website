@@ -1,23 +1,29 @@
 <template>
-  <div class="section-leistungen" itemscope itemtype="https://schema.org/Service">
+  <div class="" itemscope itemtype="https://schema.org/Service">
 
-    <!-- Einleitung -->
-    <div class="contact-page section1">
-      <div style="padding-top: 100px" class="px-4">
-        <div class="desktop"><br><br><br><br></div>
-        <h1 class="fs-40 center" style="color:#e6e4e4;" itemprop="name">
-          Leistungen – Digitale Immobilienaufnahmen mit Matterport
-        </h1>
-        <p class="fs-20 text-white center mt-5" itemprop="description">
-          Wir erfassen Gebäude mit präzisen 3D-Scans und erstellen interaktive, virtuelle Rundgänge. <br>
-          So reduzieren Sie Vor-Ort-Termine, dokumentieren Zustände nachvollziehbar <br>
-          und vereinfachen Abstimmungen zwischen Verwaltung, Eigentümern, Mietern und Dinstleistern.
-        </p>
-      </div>
-    </div>
+    <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
+      <v-row style="width: 100%; height: 900px" class="ma-0">
+        <v-col cols="6" class="d-flex justify-center align-center">
+          <header class="hero-text">
+            <h1 class="fade-in delay-1" itemprop="name">
+              Leistungen <br> Digitale Immobilienaufnahmen <br> mit Matterport
+            </h1>
 
+
+            <p class="fade-in pt-5 delay-3">
+              Wir erfassen Gebäude mit präzisen 3D-Scans und erstellen interaktive, virtuelle Rundgänge. <br>
+              So reduzieren Sie Vor-Ort-Termine, dokumentieren Zustände nachvollziehbar <br>
+              und vereinfachen Abstimmungen zwischen Verwaltung, Eigentümern, Mietern und Dinstleistern.
+            </p>
+          </header>
+        </v-col>
+        <v-col cols="6">
+
+        </v-col>
+      </v-row>
+    </section>
     <!-- Leistung 1: Digitale Hausaufnahme -->
-    <section class="leistung-block contact-page-white d-flex justify-center align-center section2" itemscope itemtype="https://schema.org/Service">
+    <section class=" d-flex justify-center align-center section2 contact-page" itemscope itemtype="https://schema.org/Service">
       <div>
         <h2 class="fs-40 center mt-10" itemprop="name">
           Digitale Hausaufnahme
@@ -47,7 +53,7 @@
             <li class="fs-22">Digitale Beschriftungen/POIs (Zähler, Anlagen, Zugänge)</li>
             <li class="fs-22">Teilen-Link & Zugriff für Dienstleister</li>
             <li class="fs-22">Nachvollziehbare Zustandsdokumentation</li>
-            <li class="fs-22">Optionale Floorplan-/Snapshot-Exporte</li>
+            <li class="fs-22">Optionale Grundriss-/Snapshot-Exporte</li>
           </ul>
         </div>
       </div>
@@ -61,7 +67,7 @@
             <v-col md="6" cols="12" class="d-flex justify-center">
               <div>
                 <h2 class="center fs-30">
-                  Digitale Wohnungsaufnahme (einzeln buchbar)
+                  Digitale Wohnungsaufnahme
                 </h2>
                 <p class="fs-23 mt-5" itemprop="description">
                   Realistische 3D-Rundgänge einzelner Einheiten <br>
@@ -85,7 +91,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/seobild.webp"
+                    src="/img/wohnungsaufnahme.png"
                     alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Desktop)"
                     width="720"
                     height="390"
@@ -136,7 +142,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/blogbild.webp"
+                    src="/img/zusatzpaket.png"
                     alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse rund um Vermietung"
                     width="720"
                     height="480"
@@ -226,10 +232,10 @@
     <section class="leistung-block section5 contact-page d-flex justify-center align-center" itemscope itemtype="https://schema.org/Service">
       <div>
         <h2 class="fs-33 center mt-10" style="color:#dddddd" itemprop="name">
-          Einsatzgebiet: Saarland & deutschlandweit
+          Einsatzgebiet: Saarland und Reihnland-Pfalz
         </h2>
         <p style="color:#dddddd" class="fs-23 center mt-5" itemprop="description">
-          Auf Anfrage in ganz Saarland und deutschlandweit. <br>
+          Auf Anfrage in ganz Saarland udn Reihnland-Pfalz. <br>
           Wir planen pragmatisch, arbeiten terminfest und liefern Ergebnisse, die im Alltag sofort nutzbar sind.
         </p>
       </div>
@@ -298,8 +304,8 @@ useHead({
             'url': 'https://immowarto.de/',
             'logo': 'https://immowarto.de/img/logo-immowarto.webp',
             'image': 'https://immowarto.de/img/logo-immowarto.webp',
-            'email': 'fastglobeit@gmail.com',
-            'telephone': '+491786565122',
+            'email': 'info@immowarte.de',
+            'telephone': '+491629741116',
             'address': {
               '@type': 'PostalAddress',
               'streetAddress': 'Roggenkamp 8',
@@ -411,4 +417,14 @@ useHead({
 .section3{ background:#fff; }
 .section4{ background:#000; padding:40px 0; }
 .section5{ background:#1a1a1a; padding:40px 0; }
+.hero-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* dunkler Overlay */
+}
+
 </style>

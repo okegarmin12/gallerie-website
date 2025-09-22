@@ -1,37 +1,33 @@
 <template>
   <div>
-    <!-- Hero / Intro -->
-    <section class="section1" itemscope aria-label="Hero-Über-uns" itemtype="https://schema.org/AboutPage">
-      <v-row style="width: 100%; min-height: 720px" class="ma-0 align-center">
-        <v-col cols="12" md="7" class="d-flex justify-center align-center">
+    <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
+      <v-row style="width: 100%; height: 900px" class="ma-0">
+        <v-col cols="6" class="d-flex justify-center align-center">
           <header class="hero-text">
-            <h1 class="fade-in delay-1" itemprop="name">Über mich – FastglobeIT</h1>
-            <h2 class="fade-in delay-2">Ehrlich. Strategisch. Ergebnisorientiert.</h2>
+            <h1 class="fade-in delay-1" itemprop="name">
+              Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
+            </h1>
+
+            <h2 class="fade-in delay-2">
+              Digitale 3D-Rundgänge für effiziente Immobilienverwaltung
+            </h2>
             <p class="fade-in pt-5 delay-3" itemprop="description">
-              Wir sind Ihre Webdesign- & SEO-Agentur aus NRW. <br> Unser Anspruch: Websites, die nicht nur gut aussehen
-              <br>
-              sondern messbar  Kund:innen gewinnen. Handwerklich sauber, <br> suchmaschinenoptimiert und mit klarer Strategie.
+              Wir erfassen Immobilien mit modernen 3D-Scans und schaffen digitale Rundgänge, <br>
+              die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
             </p>
+
             <p class="fade-in pt-5 delay-4">
-              Von Hagen & Dortmund aus betreuen wir <br> kleine und mittelständische Unternehmen deutschlandweit. <br>
-              Persönlich, zuverlässig und mit einem Fokus: Ihr Wachstum.
+              So gewinnen Teams Zeit, entlasten den Alltag und präsentieren Objekte <br>
+              professionell und zukunftsorientiert für Eigentümer, Mieter und Verwalter.
             </p>
           </header>
         </v-col>
-        <v-col cols="12" md="5" class="d-none d-sm-flex hide-on-mobile align-center justify-center">
-          <NuxtImg
-              class="fade-in delay-2"
-              itemprop="image"
-              src="/img/ueberUns.webp"
-              alt="FastglobeIT – Teamfoto"
-              width="600"
-              height="400"
-              loading="lazy"
-              title="FastglobeIT Team"
-          />
+        <v-col cols="6">
+
         </v-col>
       </v-row>
     </section>
+
 
     <!-- Werte / USP -->
     <section class="section2 d-flex align-center contact-page" itemscope aria-label="Unsere Werte" itemtype="https://schema.org/CreativeWork">
@@ -351,8 +347,8 @@ useHead({
             'url': 'https://fastglobeit.de/',
             'logo': 'https://fastglobeit.de/img/Logo.webp',
             'image': 'https://fastglobeit.de/img/Logo.webp',
-            'email': 'fastglobeit@gmail.com',
-            'telephone': '+491786565122',
+            'email': 'info@immowarte.de',
+            'telephone': '+491629741116',
             'founder': [
               { '@type': 'Person', 'name': 'Leandro Graf' },
               { '@type': 'Person', 'name': 'Stefan Franke' }

@@ -1,10 +1,12 @@
 <template>
 <div style="overflow-x: hidden">
-  <section class="section1" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
-    <v-row style="width: 100%; height: 800px" class="ma-0">
-      <v-col  cols="12" class="d-flex justify-center align-center" md="7">
-        <header class="hero-text ">
-          <h1 class="fade-in delay-1" itemprop="name">Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.</h1>
+  <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
+    <v-row style="width: 100%; height: 900px" class="ma-0">
+      <v-col cols="6" class="d-flex justify-center align-center">
+        <header class="hero-text">
+          <h1 class="fade-in delay-1" itemprop="name">
+            Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
+          </h1>
 
           <h2 class="fade-in delay-2">
             Digitale 3D-Rundgänge für effiziente Immobilienverwaltung
@@ -20,22 +22,12 @@
           </p>
         </header>
       </v-col>
+      <v-col cols="6">
 
-      <v-col cols="12" md="5" class="d-none d-sm-flex hide-on-mobile align-center ">
-        <NuxtImg
-            ref="fadeImage"
-            class="fade-in delay-2"
-            itemprop="image"
-            src="/img/Globus.webp"
-            alt="Inmmo warto – Webdesign-Agentur für Unternehmen"
-            width="600"
-            height="600"
-            loading="lazy"
-            title="Inmmo warto – Hausverwaltung digitalisierung im Saarland"
-        />
       </v-col>
     </v-row>
   </section>
+
 
 
 
@@ -100,7 +92,7 @@
             <div class="image-wrapper hide-on-mobile">
               <NuxtImg
                   class="fade-scroll delay-1 image-desktop"
-                  src="/img/mpudesktop.webp"
+                  src="/img/Matterport.png"
                   alt="Webdesign Desktop"
                   width="720"
                   height="390"
@@ -109,7 +101,7 @@
               />
               <NuxtImg
                   class="fade-scroll delay-2 image-tablet"
-                  src="/img/mputablet.webp"
+                  src="/img/Matterport2.webp"
                   alt="Inmmo warto Saarland"
                   width="314"
                   height="420"
@@ -118,7 +110,7 @@
               />
               <NuxtImg
                   class="fade-scroll delay-3 image-mobile"
-                  src="/img/mpuhandy.webp"
+                  src="/img/Matterport1.webp"
                   alt="Webdesign Mobile"
                   width="195"
                   height="335"
@@ -157,15 +149,15 @@
               <NuxtImg
                   ref="fadeImage"
                   class="fade-in delay-1 cardimg"
-                  src="/img/card1.webp"
+                  src="/img/Matterport.png"
                   alt="Hauptpaket – Digitale Hausaufnahme der Gemeinschaftsflächen"
                   width="350"
-                  height="250"
+                  height="200"
                   loading="lazy"
                   title="Hauptpaket – Digitale Hausaufnahme (Gemeinschaftsflächen)"
               />
               <div class="innercard">
-                <h3 itemprop="name">Digitale Hausaufnahme</h3>
+                <h3 itemprop="name" class="center">Digitales Grundpaket</h3>
                 <p itemprop="description" class="center">
                   3D-Erfassung aller relevanten Gemeinschaftsflächen als Grundlage für Verwalter, Eigentümer, Mieter und Dienstleister.
                 </p>
@@ -186,15 +178,15 @@
               <NuxtImg
                   ref="fadeImage"
                   class="fade-in delay-2 cardimg"
-                  src="/img/card2.webp"
+                  src="/img/Besichtigung.png"
                   alt="Wohnungsaufnahme – einzelne Einheiten als virtueller 3D-Rundgang"
                   width="350"
-                  height="250"
+                  height="200"
                   loading="lazy"
                   title="Wohnungsaufnahme – einzeln buchbar"
               />
               <div class="innercard">
-                <h3 itemprop="name">Digitale Wohnungsaufnahme</h3>
+                <h3 itemprop="name" class="center">Digitale Wohnungsaufnahme</h3>
                 <p itemprop="description" class="center">
                   Präzise 3D-Erfassung einzelner Wohneinheiten – ideal für Vermietung, Dokumentation und Abstimmungen.
                 </p>
@@ -217,15 +209,15 @@
               <NuxtImg
                   ref="fadeImage"
                   class="fade-in delay-3 cardimg"
-                  src="/img/card3.webp"
+                  src="/img/Besichtigung1.png"
                   alt="Mieter-Komfort-Paket – virtuelle Wohnungsbesichtigungen"
                   width="350"
-                  height="250"
+                  height="200"
                   loading="lazy"
                   title="Mieter-Komfort-Paket"
               />
               <div class="innercard">
-                <h3 itemprop="name">Mieter-Komfort-Paket</h3>
+                <h3 itemprop="name" class="center">Besichtigungs-Komfort-Paket</h3>
                 <p itemprop="description" class="center">
                   Virtuelle Besichtigungen für Interessenten bequem von zuhause.
                 </p>
@@ -241,27 +233,27 @@
           </div>
         </v-col>
 
-        <!-- Paket 4 – Vermietungs-Komplettpaket -->
+
         <v-col md="3" cols="12" class="d-flex mt-4 justify-center fade-scroll">
           <div style="min-height: 600px">
             <div class="price-card delay-4" itemscope itemtype="https://schema.org/Offer">
               <NuxtImg
                   ref="fadeImage"
                   class="fade-in delay-4 cardimg"
-                  src="/img/card4.webp"
+                  src="/img/Besichtigung2.png"
                   alt="Vermietungs-Komplettpaket – Organisation, virtuelle Besichtigungen, Übergabedokumentation"
                   width="350"
-                  height="250"
+                  height="200"
                   loading="lazy"
                   title="Vermietungs-Komplettpaket"
               />
               <div class="innercard">
-                <h3 itemprop="name">Vermietungs-Komplettpaket</h3>
+                <h3 itemprop="name" class="center">Vermietungs-Komplettpaket</h3>
                 <p itemprop="description" class="center">
                   Rundum-Service von A bis Z: virtuelles Vermietungsmanagement inklusive Übergabevorbereitung.
                 </p>
                 <ul>
-                  <li> Mieter-Komfort-Paket inklusiv</li>
+                  <li> Besichtigungs-Komfort-Paket inklusiv</li>
                   <br>
                   <li>Organisation & Durchführung der virtuellen Besichtigungen</li>
                   <br>
@@ -288,7 +280,8 @@
           <!-- Überschrift -->
           <v-col md="8" cols="12">
             <h2 style="color: white" class="center fade-scroll delay-2 fs-50">
-              Immobilienverwaltung neu gedacht – digital und zukunftssicher
+              Immobilienverwaltung neu gedacht <br>
+              digital und zukunftssicher
             </h2>
           </v-col>
 
@@ -304,7 +297,7 @@
               und liefern eine dauerhafte, nachvollziehbare Dokumentation.
             </p>
 
-            <p style="color: white" class="center fade-scroll fs-20 delay-4 mt-3">
+            <p style="color: white" class="center fade-scroll fs-24 delay-4 mt-3">
               Meine Aufgabe ist es, diese Technologie für Ihre Objekte nutzbar zu machen –
               von der Planung der Aufnahmen über die Umsetzung vor Ort bis zur
               strukturierten Bereitstellung der digitalen Modelle. So entsteht eine
@@ -361,7 +354,7 @@ useHead({
     { name: 'description', content: 'Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge für Mehrfamilienhäuser. Weniger Vor-Ort-Termine, mehr Transparenz und Effizient.' },
     { name: 'robots', content: 'index, follow' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-    { name: 'keywords', content: 'Matterport 3D Scan, virtuelle Rundgänge, digitale Immobilienverwaltung, Hausaufnahme, Wohnungsaufnahme, Saarland, Deutschland' },
+    { name: 'keywords', content: 'Matterport 3D Scan, virtuelle Rundgänge, digitale Immobilienverwaltung, Hausaufnahme, Wohnungsaufnahme, Saarland, Reihnland-Pfalz' },
 
     // Open Graph
     { property: 'og:title', content: 'immowarto – Digitale Immobilien & Matterport 3D' },
@@ -554,6 +547,24 @@ border-radius: 19px 19px 0 0 !important;
   .price-card {
     margin-bottom: 2rem;
   }
+}
+.hero-background {
+  background-image: url('/img/bgStartseite.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+.hero-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* dunkler Overlay */
 }
 
 

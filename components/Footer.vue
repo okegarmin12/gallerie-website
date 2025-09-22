@@ -6,15 +6,15 @@ const currentYear = new Date().getFullYear()
   <footer class="site-footer pt-5" role="contentinfo">
     <v-row style="width: 100%; height: 100%" class="ma-0 pt-5 d-flex justify-center">
       <!-- Logo -->
-      <v-col sm="3" cols="10" class="d-flex justify-center mt-7">
+      <v-col sm="3" cols="10" class="d-flex justify-center ">
         <NuxtLink to="/" title="Zur Startseite">
           <NuxtImg
-              src="/img/Logo.webp"
-              alt="Immo Warto – Digitale Immobilien & Matterport 3D"
-              width="300"
-              height="100"
+              src="/img/LogoFooter.png"
+              alt="ImmoWarto – Digitale Immobilien & Matterport 3D"
+              width="400"
+              height="260"
               loading="lazy"
-              title="Immo Warto  – Digitale Immobilien & Matterport 3D"
+              title="ImmoWarto  – Digitale Immobilien & Matterport 3D"
           />
         </NuxtLink>
       </v-col>
@@ -22,14 +22,15 @@ const currentYear = new Date().getFullYear()
       <!-- Adresse & Kontakt -->
       <v-col class="" sm="2" cols="10">
         <div class="footer-legal" itemscope itemtype="http://schema.org/LocalBusiness">
-          <h2 itemprop="name" class="footerh2">Immo Warto</h2><br><br><br>
+          <h2 itemprop="name" class="footerh2">Immo<span style="color: #fe3e4b;">warto
+          </span> </h2><br><br><br>
           <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
             <span itemprop="streetAddress">[Straße]</span>,
             <span itemprop="postalCode">[PLZ]</span>,
             <span itemprop="addressLocality">[Ort]</span>
           </span><br>
-          <span>Telefon: <a class="footerLink mt-1" title="+491786565122" href="tel:+491786565122" itemprop="telephone">[Telenummer]</a></span><br><br>
-          <span class="mt-3">E-Mail: <a class="footerLink" title="fastglobeit@gmail.com" href="mailto:fastglobeit@gmail.com" itemprop="email">[Email]</a></span>
+          <span>Telefon: <a class="footerLink mt-1" title="+491629741116" href="tel:+491629741116" itemprop="telephone">01629741116</a></span><br><br>
+          <span class="mt-3">E-Mail: <a class="footerLink" title="info@immowarte.de" href="mailto:info@immowarte.de" itemprop="email">info@immowarte.de</a></span>
         </div>
       </v-col>
 
@@ -72,11 +73,16 @@ const currentYear = new Date().getFullYear()
       </v-col>
     </v-row>
 
+
     <div class="footer-separator" />
 
     <v-row class="footer-legal justify-center">
       <v-col cols="10">
-        <p>&copy; {{ currentYear }} Immo Warto – Digitale Immobilienaufnahmen &amp; Matterport&nbsp;3D im Saarland</p>
+        <p>&copy; {{ currentYear }} Immo
+          <span style="color: #fe3e4b;">
+            warto
+          </span>
+          – Digitale Immobilienaufnahmen &amp; Matterport&nbsp;3D im Saarland</p>
         <ul class="footer-nav">
           <li><NuxtLink class="footerLink" title="Impressum" to="/impressum">Impressum</NuxtLink></li>
           <li class="mt-1"><NuxtLink title="Datenschutz" class="footerLink" to="/datenschutz">Datenschutz</NuxtLink></li>
