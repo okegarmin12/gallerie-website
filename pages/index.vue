@@ -345,7 +345,7 @@ onMounted(() => {
 
 
 useHead({
-  title: 'immowarto – Digitale Immobilien & Matterport 3D | Virtuelle Rundgänge',
+  title: 'Immowarto – Digitale Immobilien & Matterport 3D | Virtuelle Rundgänge',
   htmlAttrs: { lang: 'de' },
   meta: [
     { name: 'description', content: 'Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge für Mehrfamilienhäuser. Weniger Vor-Ort-Termine, mehr Transparenz und Effizient.' },

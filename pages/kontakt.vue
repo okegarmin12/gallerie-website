@@ -187,10 +187,8 @@ useHead({
 /* Mini-Cards in Grid */
 .info-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
 .mini-card{
-
   padding: 1rem 1.2rem;
   color: white;
-
 }
 .mini-card h4{ font-size: 1.05rem; margin-bottom: .4rem; }
 .mini-card p, .mini-card li{ color:#444; }

@@ -5,11 +5,11 @@
     <h1 style="color: white">Impressum</h1>
 
     <address style="color: white">
-      <p itemprop="name">FastGlobe IT Franke/Graf GbR</p>
+      <p itemprop="name">Immowarto</p>
       <p>
         <span class="footerLink" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span itemprop="streetAddress">Roggenkamp 8</span><br>
-          <span itemprop="postalCode">58093</span> <span itemprop="addressLocality">Hagen</span>
+          <span itemprop="streetAddress">Hauptstraße 135</span><br>
+          <span itemprop="postalCode">66346</span> <span itemprop="addressLocality">Püttlingen</span>
         </span><br>
         Tel: <a class="footerLink"  itemprop="telephone" href="tel:+4916092690060">+49 160 92690060</a><br>
         E-Mail: <a class="footerLink  " itemprop="email" href="mailto:info@immowarto.de">info@immowarto.de</a>

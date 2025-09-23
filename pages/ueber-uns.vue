@@ -246,30 +246,32 @@ onMounted(() => {
 })
 
 useHead({
-  title: 'Über uns – FastglobeIT | Webdesign & SEO aus NRW',
+  title: 'Immowarto- Überuns | Digitale Immobilien & Matterport 3D',
   htmlAttrs: { lang: 'de' },
   meta: [
-    { name: 'description', content: 'Lernen Sie FastglobeIT kennen: Webdesign & SEO aus Hagen/Dortmund für KMU. Strategisch, performant und messbar. Jetzt unverbindlich kennenlernen.' },
-    { name: 'keywords', content: 'FastglobeIT, Webdesign NRW, SEO Hagen, SEO Dortmund, Website erstellen lassen, Webagentur KMU, Responsive Webdesign, Core Web Vitals, Technische SEO, Online Marketing NRW' },
+    { name: 'description', content: 'Über uns: Wir verbinden Verwaltungspraxis mit Matterport-3D. Digitale Haus- & Wohnungsaufnahmen, virtuelle Rundgänge und klare, belastbare Dokumentation – für weniger Vor-Ort-Termine und mehr Transparenz.' },
+    { name: 'keywords', content: 'Immowarto, Matterport 3D, virtuelle Rundgänge, digitale Immobilienaufnahme, Hausaufnahme, Wohnungsaufnahme, WEG Verwaltung, Vermietung, Dokumentation, Saarland, Rheinland-Pfalz, NRW' },
     { name: 'robots', content: 'index, follow' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-    { name: 'author', content: 'FastglobeIT Franke/Graf GbR' },
-    { name: 'publisher', content: 'FastglobeIT Franke/Graf GbR' },
-    // Open Graph
-    { property: 'og:title', content: 'Über uns – FastglobeIT | Webdesign & SEO aus NRW' },
-    { property: 'og:description', content: 'Wir gestalten Websites, die wachsen – mit SEO, Performance & klarer Strategie.' },
+    { name: 'author', content: 'immowarto' },
+    { name: 'publisher', content: 'immowarto' },
+
+// Open Graph
+    { property: 'og:title', content: 'Über uns – Immowarto | Digitale Immobilien & Matterport 3D' },
+    { property: 'og:description', content: 'Wir machen Immobilien digital erlebbar: Matterport-3D-Scans, virtuelle Rundgänge und praxisnahe Prozesse – aus Verwaltungserfahrung entstanden.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://fastglobeit.de/ueber-uns' },
-    { property: 'og:image', content: 'https://fastglobeit.de/img/Logo.webp' },
+    { property: 'og:url', content: 'https://immowarto.de/ueber-uns' },
+    { property: 'og:image', content: 'https://immowarto.de/img/Logo.webp' },
     { property: 'og:locale', content: 'de_DE' },
-    // Twitter
+
+// Twitter
     { name: 'twitter:card', content: 'summary_large_image' },
-    { name: 'twitter:title', content: 'Über uns – FastglobeIT' },
-    { name: 'twitter:description', content: 'Webdesign & SEO aus NRW. Lernen Sie unser Team & unseren Prozess kennen.' },
-    { name: 'twitter:image', content: 'https://fastglobeit.de/img/Logo.webp' }
+    { name: 'twitter:title', content: 'Über uns – immowarto' },
+    { name: 'twitter:description', content: 'Matterport-3D, virtuelle Rundgänge & digitale Dokumentation – wer wir sind und wie wir arbeiten.' },
+    { name: 'twitter:image', content: 'https://immowarto.de/img/Logo.webp' }
   ],
   link: [
-    { rel: 'canonical', href: 'https://fastglobeit.de/ueber-uns' }
+    { rel: 'canonical', href: 'https://immowarto.de/ueber-uns' }
   ],
   script: [
     {
@@ -279,26 +281,22 @@ useHead({
         '@graph': [
           {
             '@type': 'AboutPage',
-            '@id': 'https://fastglobeit.de/ueber-uns#about',
-            'url': 'https://fastglobeit.de/ueber-uns',
-            'name': 'Über uns – FastglobeIT',
-            'isPartOf': { '@id': 'https://fastglobeit.de/#website' },
-            'about': { '@id': 'https://fastglobeit.de/#org' },
-            'inLanguage': 'de'
-          },
+            '@id': 'https://immowarto.de/ueber-uns#about',
+            'url': 'https://immowarto.de/ueber-uns',
+            'name': 'Über uns – immowarto',
+            'isPartOf': { '@id': 'https://immowarto.de/#website' },
+              'about': { '@id': 'https://immowarto.de/#org' },
+                'inLanguage': 'de'
+              },
           {
             '@type': 'Organization',
-            '@id': 'https://fastglobeit.de/#org',
-            'name': 'FastglobeIT Franke/Graf GbR',
-            'url': 'https://fastglobeit.de/',
-            'logo': 'https://fastglobeit.de/img/Logo.webp',
-            'image': 'https://fastglobeit.de/img/Logo.webp',
-            'email': 'info@immowarto.de',
+            '@id': 'https://immowarto.de/#org',
+            'name': 'immowarto',
+            'url': 'https://immowarto.de/',
+            'logo': 'https://immowarto.de/img/Logo.webp',
+            'image': 'https://immowarto.de/img/Logo.webp',
+            'email': 'info@immowarte.de',
             'telephone': '+4916092690060',
-            'founder': [
-              { '@type': 'Person', 'name': 'Leandro Graf' },
-              { '@type': 'Person', 'name': 'Stefan Franke' }
-            ],
             'address': {
               '@type': 'PostalAddress',
               'streetAddress': 'Roggenkamp 8',
@@ -309,33 +307,43 @@ useHead({
             'areaServed': [
               { '@type': 'AdministrativeArea', 'name': 'Nordrhein-Westfalen' },
               { '@type': 'Country', 'name': 'Deutschland' }
-            ]
+            ],
+            'sameAs': []
           },
           {
             '@type': 'WebSite',
-            '@id': 'https://fastglobeit.de/#website',
-            'url': 'https://fastglobeit.de/',
-            'name': 'FastglobeIT',
+            '@id': 'https://immowarto.de/#website',
+            'url': 'https://immowarto.de/',
+            'name': 'immowarto',
             'inLanguage': 'de'
           },
           {
             '@type': 'FAQPage',
-            '@id': 'https://fastglobeit.de/ueber-uns#faq',
+            '@id': 'https://immowarto.de/ueber-uns#faq',
             'mainEntity': [
               {
                 '@type': 'Question',
                 'name': 'Wie schnell könnt ihr starten?',
-                'acceptedAnswer': { '@type': 'Answer', 'text': 'In der Regel innerhalb von 1–2 Wochen.' }
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'In der Regel innerhalb von 1–2 Wochen nach Klärung von Umfang, Zugängen und Terminen.'
+                }
               },
               {
                 '@type': 'Question',
                 'name': 'Welche Systeme nutzt ihr?',
-                'acceptedAnswer': { '@type': 'Answer', 'text': 'Nuxt/Vue, Headless‑CMS und moderne Hosting‑Setups.' }
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Matterport-3D (Pro-Kameras/kompatible Sensoren) mit Bereitstellung über die Matterport-Cloud – teilbar per Link, optional passwortgeschützt oder als Website-Einbettung. Inklusive Labels/POIs, Snapshots und auf Wunsch Grundriss-Export. DSGVO-konforme Speicherung, Zugriffe nach Absprache.'
+                }
               },
               {
                 '@type': 'Question',
                 'name': 'Betreut ihr auch nach dem Launch?',
-                'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja – mit „SEO & Pflege“ als laufendem Service.' }
+                'acceptedAnswer': {
+                  '@type': 'Answer',
+                  'text': 'Ja – mit „Pflege & Updates“: Monitoring der Links, Rescans bei Änderungen, Erweiterung der Labels/POIs, Rechte- und Zugriffsmanagement sowie technische Aktualisierungen. Auf Wunsch mit SLA und festen Reaktionszeiten.'
+                }
               }
             ]
           }
