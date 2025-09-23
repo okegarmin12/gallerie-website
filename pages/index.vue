@@ -2,7 +2,7 @@
 <div style="overflow-x: hidden">
   <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
     <v-row style="width: 100%; height: 900px" class="ma-0">
-      <v-col cols="6" class="d-flex justify-center align-center">
+      <v-col cols="12" md="7" class="d-flex justify-center align-center">
         <header class="hero-text">
           <h1 class="fade-in delay-1" itemprop="name">
             Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
@@ -22,9 +22,7 @@
           </p>
         </header>
       </v-col>
-      <v-col cols="6">
 
-      </v-col>
     </v-row>
   </section>
 
@@ -35,7 +33,6 @@
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col cols="12" class="d-flex align-center" md="12">
         <v-row style="width: 100%; height: 100%" class="ma-0 justify-center">
-
           <v-col md="8" cols="12">
             <h2 style="color: white" class="center fade-scroll delay-2 fs-50" itemprop="name">
               Unsere Leistungen im Überblick
@@ -133,7 +130,7 @@
     <v-row style="width: 100%;" class="ma-0 align-center">
       <v-col md="12" cols="12" class="d-flex justify-center">
         <div>
-          <h2 class=" fs-50">Unsere Pakete für digitale Immobilienaufnahmen</h2>
+          <h2 class="hero-text1 center " style="color: black">Unsere Pakete für digitale Immobilienaufnahmen</h2>
           <p class=" fs-24 center mt-5">
             Ob Grundausstattung oder Rundumservice wählen Sie das Paket, das zu Ihrem Objekt passt. <br>
             Alle Angebote sind transparent kalkuliert und lassen sich flexibel kombinieren.
@@ -279,7 +276,7 @@
 
           <!-- Überschrift -->
           <v-col md="8" cols="12">
-            <h2 style="color: white" class="center fade-scroll delay-2 fs-50">
+            <h2 style="color: white" class="center fade-scroll delay-2 hero-text1">
               Immobilienverwaltung neu gedacht <br>
               digital und zukunftssicher
             </h2>

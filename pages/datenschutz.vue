@@ -111,7 +111,7 @@ useHead({
           "@type": "Organization",
           "name": "FastGlobe IT Franke/Graf GbR",
           "url": "https://fastglobeit.de",
-          "email": "info@immowarte.de",
+          "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Roggenkamp 8",

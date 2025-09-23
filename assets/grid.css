@@ -370,7 +370,13 @@ html, body {
     color: white;
 }
 .hero-text h1 {
-    font-size: 2.5rem;
+    font-size: calc(1.4rem + 1.3vw);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: white;
+}
+.hero-text1  {
+    font-size: calc(1.4rem + 1.3vw);
     font-weight: 800;
     margin-bottom: 1rem;
     color: white;

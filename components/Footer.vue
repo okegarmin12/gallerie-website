@@ -29,8 +29,8 @@ const currentYear = new Date().getFullYear()
             <span itemprop="postalCode">[PLZ]</span>,
             <span itemprop="addressLocality">[Ort]</span>
           </span><br>
-          <span>Telefon: <a class="footerLink mt-1" title="+491629741116" href="tel:+491629741116" itemprop="telephone">01629741116</a></span><br><br>
-          <span class="mt-3">E-Mail: <a class="footerLink" title="info@immowarte.de" href="mailto:info@immowarte.de" itemprop="email">info@immowarte.de</a></span>
+          <span>Telefon: <a class="footerLink mt-1" title="+4916092690060" href="tel:+4916092690060" itemprop="telephone">+49 160 92690060</a></span><br><br>
+          <span class="mt-3">E-Mail: <a class="footerLink" title="info@immowarto.de" href="mailto:info@immowarto.de" itemprop="email">info@immowarto.de</a></span>
         </div>
       </v-col>
 

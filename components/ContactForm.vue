@@ -29,6 +29,7 @@ const sendForm = () => {
           class="mt-5"
           id="Name"
           v-model="name"
+
           label="Name"
           required
           autocomplete="name"
@@ -54,7 +55,10 @@ const sendForm = () => {
           v-model="message"
           required
       />
-      <v-btn type="submit">Absenden</v-btn>
+      <div class="d-flex justify-center">
+      <v-btn  type="submit">Absenden</v-btn>
+
+      </div>
     </fieldset>
   </form>
 </template>

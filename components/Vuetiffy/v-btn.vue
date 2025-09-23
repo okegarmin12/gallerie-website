@@ -64,8 +64,8 @@ const variantClass = computed(() => {
 
 /* Variants */
 .v-btn--primary {
-  background-color: #111;
-  color: #fff;
+  background-color: #fff;
+  color: #111;
 }
 .v-btn--primary:hover {
   background-color: #222;

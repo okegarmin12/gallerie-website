@@ -11,8 +11,8 @@
           <span itemprop="streetAddress">Roggenkamp 8</span><br>
           <span itemprop="postalCode">58093</span> <span itemprop="addressLocality">Hagen</span>
         </span><br>
-        Tel: <a class="footerLink"  itemprop="telephone" href="tel:+491629741116">01629741116</a><br>
-        E-Mail: <a class="footerLink  " itemprop="email" href="mailto:info@immowarte.de">info@immowarte.de</a>
+        Tel: <a class="footerLink"  itemprop="telephone" href="tel:+4916092690060">+49 160 92690060</a><br>
+        E-Mail: <a class="footerLink  " itemprop="email" href="mailto:info@immowarto.de">info@immowarto.de</a>
       </p>
     </address>
 
@@ -108,7 +108,7 @@ useHead({
           "@type": "Organization",
           "name": "FastGlobe IT Franke/Graf GbR",
           "url": "https://fastglobeit.de",
-          "email": "info@immowarte.de",
+          "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Roggenkamp 8",

@@ -21,7 +21,7 @@
               <NuxtLink to="/leistungen" title="Leistungen: Webdesign & SEO" class="headerLink">Leistungen</NuxtLink>
             </li>
             <li class="nav-item">
-              <NuxtLink to="/ueber-uns" title="FastglobeIT kennenlernen" class="headerLink">Über mich</NuxtLink>
+              <NuxtLink to="/ueber-uns" title="FastglobeIT kennenlernen" class="headerLink">Über uns</NuxtLink>
             </li>
 
           </ul>
@@ -30,7 +30,7 @@
 
       <v-col cols="6" lg="3" sm="3" class="d-flex align-center justify-end pr-5">
         <NuxtLink class="btn  headerLink d-none d-sm-inline-block" to="/kontakt" title="Kontakt aufnehmen">
-          kontakt
+          Kontakt
         </NuxtLink>
         <button class="burger d-sm-none" @click="toggleMobileNav">☰</button>
       </v-col>

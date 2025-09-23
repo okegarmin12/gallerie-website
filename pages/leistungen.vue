@@ -3,9 +3,9 @@
 
     <section class="section1 hero-background" itemscope aria-label="Hero-Startbereich" itemtype="https://schema.org/LocalBusiness">
       <v-row style="width: 100%; height: 900px" class="ma-0">
-        <v-col cols="6" class="d-flex justify-center align-center">
+        <v-col cols="12" md="7" class="d-flex justify-center align-center">
           <header class="hero-text">
-            <h1 class="fade-in delay-1" itemprop="name">
+            <h1 class="fade-in  delay-1" itemprop="name">
               Leistungen <br> Digitale Immobilienaufnahmen <br> mit Matterport
             </h1>
 
@@ -16,9 +16,6 @@
               und vereinfachen Abstimmungen zwischen Verwaltung, Eigentümern, Mietern und Dinstleistern.
             </p>
           </header>
-        </v-col>
-        <v-col cols="6">
-
         </v-col>
       </v-row>
     </section>
@@ -304,8 +301,8 @@ useHead({
             'url': 'https://immowarto.de/',
             'logo': 'https://immowarto.de/img/logo-immowarto.webp',
             'image': 'https://immowarto.de/img/logo-immowarto.webp',
-            'email': 'info@immowarte.de',
-            'telephone': '+491629741116',
+            'email': 'info@immowarto.de',
+            'telephone': '+4916092690060',
             'address': {
               '@type': 'PostalAddress',
               'streetAddress': 'Roggenkamp 8',
