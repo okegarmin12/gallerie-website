@@ -16,14 +16,6 @@
       </p>
     </address>
 
-    <section style="color: white">
-      <h2>Website erstellt von</h2>
-      <ul>
-        <li><a class="footerLink" href="https://franke-arts.de" target="_blank" rel="noopener">Stefan Franke</a></li>
-        <li><a class="footerLink" href="https://leandro-graf.de" target="_blank" rel="noopener">Leandro Graf</a></li>
-      </ul>
-    </section>
-
     <article>
       <h2>Haftung für Inhalte</h2>
       <p>
