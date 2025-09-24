@@ -101,7 +101,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/seobildmobile.webp"
+                    src="/img/wohnungsaufnahme.png"
                     alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Mobile)"
                     width="315"
                     height="195"
@@ -114,7 +114,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/seobild.webp"
+                    src="/img/wohnungsaufnahme.png"
                     alt="Digitale Wohnungsaufnahme – Matterport 3D Rundgang (Tablet)"
                     width="540"
                     height="292"
@@ -152,7 +152,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/blogbild.webp"
+                    src="/img/zusatzpaket.png"
                     alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse (Tablet)"
                     width="540"
                     height="330"
@@ -165,7 +165,7 @@
               <div class="image-wrapper">
                 <NuxtImg
                     class="image-desktop"
-                    src="/img/blogmobile.webp"
+                    src="/img/zusatzpaket.png"
                     alt="Zubuchbare Zusatzpakete – Virtuelle Prozesse (Mobile)"
                     width="330"
                     height="220"
@@ -262,7 +262,7 @@ useHead({
       name: 'description',
       content: 'Digitale Hausaufnahme, Wohnungsaufnahme, Zusatzpakete (virtuelle Besichtigungen) sowie Pflege & Rescans. Matterport-3D für effiziente, transparente Immobilienprozesse.'
     },
-    { name: 'keywords', content: 'Matterport 3D Scan, Digitale Hausaufnahme, Digitale Wohnungsaufnahme, Virtuelle Rundgänge, Vermietung digital, Saarland, Hagen, Dortmund' },
+    { name: 'keywords', content: 'Matterport 3D Scan, Digitale Hausaufnahme, Digitale Wohnungsaufnahme, Virtuelle Rundgänge, Vermietung digital, Saarland,  Dortmund' },
     { name: 'author', content: 'immowarto' },
     { name: 'publisher', content: 'immowarto' },
     { name: 'robots', content: 'index, follow' },

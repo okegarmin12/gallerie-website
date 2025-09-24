@@ -103,7 +103,7 @@ useHead({
     { property: 'og:description', content: 'Digitale Immobilienaufnahme mit Matterport. Kontaktieren Sie uns für eine unverbindliche Erstberatung.' },
     { property: 'og:type', content: 'website' },
     { property: 'og:url', content: 'https://immowarto.de/kontakt' },
-    { property: 'og:image', content: 'https://immowarto.de/img/logo-immowarto.webp' },
+    { property: 'og:image', content: 'https://immowarto.de/img/Logo.webp' },
     { property: 'og:locale', content: 'de_DE' },
 
     // Twitter

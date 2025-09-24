@@ -53,7 +53,7 @@
 
 <script setup lang="ts">
 useHead({
-  title: 'Impressum – FastGlobe IT Franke/Graf GbR',
+  title: 'Impressum – Immowarto',
   htmlAttrs: {
     lang: 'de',
   },
@@ -61,7 +61,7 @@ useHead({
     {
       name: 'description',
       content:
-          'Impressum der FastGlobe IT Franke/Graf GbR: Angaben gemäß § 5 TMG, Kontaktdaten, Verantwortliche, Urheberrecht und Haftungsausschluss.',
+          'Impressum von Immowarto: Angaben gemäß § 5 TMG, Kontaktdaten, Verantwortliche, Urheberrecht und Haftungsausschluss.',
     },
     {
       name: 'robots',
@@ -69,22 +69,22 @@ useHead({
     },
     {
       name: 'author',
-      content: 'FastGlobe IT Franke/Graf GbR',
+      content: 'Immowarto',
     },
     {
       name: 'publisher',
-      content: 'FastGlobe IT Franke/Graf GbR',
+      content: 'Immowarto',
     },
     {
       name: 'keywords',
       content:
-          'Impressum, Anbieterkennzeichnung, FastGlobeIT, Stefan Franke, Leandro Graf, Kontakt, TMG, IT-Dienstleister Hagen',
+          'Impressum, Anbieterkennzeichnung, Immowarto, Kontakt, TMG, Matterport-Dienstleister Saarland',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://fastglobeit.de/impressum',
+      href: 'https://immowarto.de/impressum',
     },
   ],
   script: [
@@ -93,13 +93,13 @@ useHead({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Impressum – FastGlobe IT Franke/Graf GbR",
-        "url": "https://fastglobeit.de/impressum",
+        "name": "Impressum – Immowarto",
+        "url": "https://Immowarto.de/impressum",
         "inLanguage": "de",
         "publisher": {
           "@type": "Organization",
-          "name": "FastGlobe IT Franke/Graf GbR",
-          "url": "https://fastglobeit.de",
+          "name": "Immowarto",
+          "url": "https://Immowarto.de",
           "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",

@@ -295,7 +295,7 @@
             </p>
 
             <p style="color: white" class="center fade-scroll fs-24 delay-4 mt-3">
-              Meine Aufgabe ist es, diese Technologie für Ihre Objekte nutzbar zu machen –
+              Unsere Aufgabe ist es, diese Technologie für Ihre Objekte nutzbar zu machen –
               von der Planung der Aufnahmen über die Umsetzung vor Ort bis zur
               strukturierten Bereitstellung der digitalen Modelle. So entsteht eine
               nahtlose Verbindung zwischen technischer Innovation und dem

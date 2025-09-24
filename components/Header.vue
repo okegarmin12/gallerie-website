@@ -6,11 +6,11 @@
         <NuxtLink to="/" title="Zur Startseite">
           <NuxtImg
               src="/img/Logo.png"
-              alt="FastglobeIT Agentur für Webentwicklung, SEO und Performance"
+              alt="Immowarto Logo"
               class="ml-5 mt-3"
               width="200"
               height="90"
-              title="FastglobeIT Agentur für Webentwicklung, SEO und Performance"
+              title="Immowarto Logo"
           />
         </NuxtLink>
       </v-col>
@@ -18,10 +18,10 @@
         <nav aria-label="Hauptnavigation"  role="navigation">
           <ul class="nav-list">
             <li class="nav-item">
-              <NuxtLink to="/leistungen" title="Leistungen: Webdesign & SEO" class="headerLink">Leistungen</NuxtLink>
+              <NuxtLink to="/leistungen" title="Leistungen: Matterport 3D scan" class="headerLink">Leistungen</NuxtLink>
             </li>
             <li class="nav-item">
-              <NuxtLink to="/ueber-uns" title="FastglobeIT kennenlernen" class="headerLink">Über uns</NuxtLink>
+              <NuxtLink to="/ueber-uns" title="Immowarto kennenlernen" class="headerLink">Über uns</NuxtLink>
             </li>
 
           </ul>
@@ -39,8 +39,8 @@
     <!-- Mobile Menü -->
     <nav aria-label="Mobile Navigation" role="navigation" class="mobile-nav d-sm-none" v-if="showMobileNav">
       <ul class="mobile-nav-list">
-        <li><NuxtLink title="Leistungen: Webdesign & SEO" to="/leistungen" @click="closeMobileNav">Leistungen</NuxtLink></li>
-        <li><NuxtLink  title="FastglobeIT kennenlernen" to="/ueber-uns" @click="closeMobileNav">Über uns</NuxtLink></li>
+        <li><NuxtLink title="Leistungen: 3D Scann ihrer Immobilie" to="/leistungen" @click="closeMobileNav">Leistungen</NuxtLink></li>
+        <li><NuxtLink  title="Immowarto kennenlernen" to="/ueber-uns" @click="closeMobileNav">Über uns</NuxtLink></li>
         <li><NuxtLink title="Kontaktiere uns direkt" to="/kontakt" @click="closeMobileNav">Kontakt</NuxtLink></li>
       </ul>
     </nav>

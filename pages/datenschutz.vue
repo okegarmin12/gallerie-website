@@ -18,8 +18,6 @@
       </ul>
       </div>
 
-
-
       <h4>Wofür nutzen wir Ihre Daten?</h4>
       <p>Zur Bereitstellung, Analyse und Sicherheit der Website sowie zur Kontaktaufnahme bei Anfragen.</p>
 
@@ -38,7 +36,7 @@
       <p>Adresse: Otto-Ostrowski-Straße 7, 10249 Berlin<br/>
         Datenschutzerklärung: <a href="https://www.strato.de/datenschutz/" target="_blank">strato.de/datenschutz</a></p>
     </section>
-
+    
     <section>
       <h2>3. Ihre Rechte im Detail</h2>
       <ul>
@@ -65,7 +63,7 @@
 
 <script setup lang="ts">
 useHead({
-  title: 'Datenschutzerklärung – FastGlobe IT Franke/Graf GbR',
+  title: 'Datenschutzerklärung – Immowarto',
   htmlAttrs: {
     lang: 'de'
   },
@@ -73,7 +71,7 @@ useHead({
     {
       name: 'description',
       content:
-          'In unserer Datenschutzerklärung erfahren Sie, wie FastGlobe IT Franke/Graf GbR mit personenbezogenen Daten umgeht: Art der Datenverarbeitung gemäß DSGVO.',
+          'In unserer Datenschutzerklärung erfahren Sie, wie Immowarto mit personenbezogenen Daten umgeht: Art der Datenverarbeitung gemäß DSGVO.',
     },
     {
       name: 'robots',
@@ -81,21 +79,21 @@ useHead({
     },
     {
       name: 'author',
-      content: 'FastGlobe IT Franke/Graf GbR',
+      content: 'Immowarto',
     },
     {
       name: 'publisher',
-      content: 'FastGlobe IT Franke/Graf GbR',
+      content: 'Immowarto',
     },
     {
       name: 'keywords',
-      content: 'Datenschutzerklärung, Datenschutz, DSGVO, FastGlobeIT, Hagen, personenbezogene Daten, IT-Dienstleister, Website-Sicherheit',
+      content: 'Datenschutzerklärung, Datenschutz, DSGVO, Immowarto, Saarland, personenbezogene Daten, IT-Dienstleister, Website-Sicherheit',
     },
   ],
   link: [
     {
       rel: 'canonical',
-      href: 'https://fastglobeit.de/datenschutz',
+      href: 'https://Immowarto.de/datenschutz',
     },
   ],
   script: [
@@ -104,13 +102,13 @@ useHead({
       children: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "PrivacyPolicy",
-        "name": "Datenschutzerklärung – FastGlobe IT",
-        "url": "https://fastglobeit.de/datenschutz",
+        "name": "Datenschutzerklärung – Immowarto",
+        "url": "https://Immowarto.de/datenschutz",
         "inLanguage": "de",
         "publisher": {
           "@type": "Organization",
-          "name": "FastGlobe IT Franke/Graf GbR",
-          "url": "https://fastglobeit.de",
+          "name": "Immowarto",
+          "url": "https://immowarto.de",
           "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
