@@ -351,7 +351,7 @@ useHead({
     { name: 'description', content: 'Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge für Mehrfamilienhäuser. Weniger Vor-Ort-Termine, mehr Transparenz und Effizient.' },
     { name: 'robots', content: 'index, follow' },
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-    { name: 'keywords', content: 'Matterport 3D Scan, virtuelle Rundgänge, digitale Immobilienverwaltung, Hausaufnahme, Wohnungsaufnahme, Saarland, Reihnland-Pfalz' },
+    { name: 'keywords', content: 'Matterport 3D Scan, virtuelle Rundgänge, digitale Immobilienverwaltung, Hausaufnahme, Wohnungsaufnahme, Saarland, Rheinland-Pfalz' },
 
     // Open Graph
     { property: 'og:title', content: 'immowarto – Digitale Immobilien & Matterport 3D' },
