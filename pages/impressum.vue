@@ -103,9 +103,9 @@ useHead({
           "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Roggenkamp 8",
-            "addressLocality": "Hagen",
-            "postalCode": "58093",
+            "streetAddress": "Kranichweg 4a",
+            "addressLocality": "Schwalbach",
+            "postalCode": "66773",
             "addressCountry": "DE"
           }
         }

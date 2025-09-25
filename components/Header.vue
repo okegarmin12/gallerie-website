@@ -18,6 +18,9 @@
         <nav aria-label="Hauptnavigation"  role="navigation">
           <ul class="nav-list">
             <li class="nav-item">
+              <NuxtLink to="/" title="Leistungen: Matterport 3D scan" class="headerLink">Startseite</NuxtLink>
+            </li>
+            <li class="nav-item">
               <NuxtLink to="/leistungen" title="Leistungen: Matterport 3D scan" class="headerLink">Leistungen</NuxtLink>
             </li>
             <li class="nav-item">

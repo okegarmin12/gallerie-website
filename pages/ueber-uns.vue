@@ -299,9 +299,9 @@ useHead({
             'telephone': '+4916092690060',
             'address': {
               '@type': 'PostalAddress',
-              'streetAddress': 'Roggenkamp 8',
-              'postalCode': '58093',
-              'addressLocality': 'Hagen',
+              'streetAddress': 'Kranichweg 4a',
+              'postalCode': '66773',
+              'addressLocality': 'Schwalbach',
               'addressCountry': 'DE'
             },
             'areaServed': [

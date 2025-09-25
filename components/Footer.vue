@@ -25,9 +25,9 @@ const currentYear = new Date().getFullYear()
           <h2 itemprop="name" class="footerh2">Immo<span style="color: #fe3e4b;">warto
           </span> </h2><br><br><br>
           <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-            <span itemprop="streetAddress">[Straße]</span>,
-            <span itemprop="postalCode">[PLZ]</span>,
-            <span itemprop="addressLocality">[Ort]</span>
+            <span itemprop="streetAddress">Kranichweg 4a</span>,
+            <span itemprop="postalCode">66773</span>,
+            <span itemprop="addressLocality">Schwalbach</span>
           </span><br>
           <span>Telefon: <a class="footerLink mt-1" title="+4916092690060" href="tel:+4916092690060" itemprop="telephone">+49 160 92690060</a></span><br><br>
           <span class="mt-3">E-Mail: <a class="footerLink" title="info@immowarto.de" href="mailto:info@immowarto.de" itemprop="email">info@immowarto.de</a></span>
