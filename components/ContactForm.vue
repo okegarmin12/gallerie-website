@@ -162,7 +162,7 @@ export default {
           console.log('[sendEmail] Bestätigungs-E-Mail an Nutzer gesendet:', responseUser);
 
           // Rücksetzen nach erfolgreicher E-Mail
-          this.name = 'Vielen Dank für Ihre Anfrage.';
+          this.name = '';
           this.email = '';
           this.telefonnummer = '';
           this.text = '';
