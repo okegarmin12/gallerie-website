@@ -7,7 +7,7 @@
     <address style="color: white">
       <p itemprop="name">Immowarto</p>
       <p>
-        <span class="footerLink" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <span class="footerLink" itemprop="address" itemscope itemtype="https://sc hema.org/PostalAddress">
           <span itemprop="streetAddress">Hauptstraße 135</span><br>
           <span itemprop="postalCode">66346</span> <span itemprop="addressLocality">Püttlingen</span>
         </span><br>

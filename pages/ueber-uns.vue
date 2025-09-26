@@ -7,7 +7,6 @@
             <h1 class="fade-in delay-1" itemprop="name">
               Immobilien digital gedacht
             </h1>
-
             <h2 class="fade-in delay-2">
               Aus Verwaltungspraxis entstanden <br> für Ihren Alltag gebaut
             </h2>
@@ -15,18 +14,14 @@
               Wir verbinden mehrjährige Erfahrung in der Immobilienverwaltung mit Matterport-3D, <br>
               damit Prozesse schlanker werden und Entscheidungen schneller fallen.
             </p>
-
             <p class="fade-in pt-5 delay-4">
               Unser Fokus: pragmatische Lösungen, klare Kommunikation und Ergebnisse, <br>
               die Zeit sparen und Transparenz schaffen.
             </p>
           </header>
         </v-col>
-
       </v-row>
     </section>
-
-
     <!-- Werte / USP -->
     <section class="section2 d-flex align-center contact-page" itemscope aria-label="Unsere Werte" itemtype="https://schema.org/CreativeWork">
       <v-row style="width: 100%;" class="ma-0 align-center">
@@ -79,7 +74,6 @@
         </v-col>
       </v-row>
     </section>
-
     <!-- Team -->
     <section class="section3 hero3-background d-flex align-center contact-page-white" itemscope aria-label="Team" itemtype="https://schema.org/Organization">
       <v-row style="width: 100%;" class="ma-0 align-center">
@@ -132,7 +126,6 @@
         </v-col>
       </v-row>
     </section>
-
     <!-- Vertrauen / Zahlen -->
     <section class="section5 d-flex align-center contact-page-black" itemscope aria-label="Vertrauen" itemtype="https://schema.org/CreativeWork">
       <v-row style="width: 100%;" class="ma-0 align-center">
@@ -192,7 +185,6 @@
         </v-col>
       </v-row>
     </section>
-
     <!-- FAQ -->
     <section class="section3 d-flex align-center contact-page-white" itemscope itemtype="https://schema.org/FAQPage" aria-label="FAQ">
       <v-row style="width: 100%;" class="ma-0 align-center">
@@ -255,7 +247,6 @@ useHead({
     { name: 'viewport', content: 'width=device-width, initial-scale=1' },
     { name: 'author', content: 'immowarto' },
     { name: 'publisher', content: 'immowarto' },
-
 // Open Graph
     { property: 'og:title', content: 'Über uns – Immowarto | Digitale Immobilien & Matterport 3D' },
     { property: 'og:description', content: 'Wir machen Immobilien digital erlebbar: Matterport-3D-Scans, virtuelle Rundgänge und praxisnahe Prozesse – aus Verwaltungserfahrung entstanden.' },
@@ -263,7 +254,6 @@ useHead({
     { property: 'og:url', content: 'https://immowarto.de/ueber-uns' },
     { property: 'og:image', content: 'https://immowarto.de/img/Logo.webp' },
     { property: 'og:locale', content: 'de_DE' },
-
 // Twitter
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: 'Über uns – immowarto' },
