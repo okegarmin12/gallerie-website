@@ -289,9 +289,9 @@ useHead({
             'telephone': '+4916092690060',
             'address': {
               '@type': 'PostalAddress',
-              'streetAddress': 'Kranichweg 4a',
-              'postalCode': '66773',
-              'addressLocality': 'Schwalbach',
+              'streetAddress': 'Malstatter Markt 7',
+              'postalCode': '66115',
+              'addressLocality': 'Saarbrücken',
               'addressCountry': 'DE'
             },
             'areaServed': [

@@ -112,9 +112,9 @@ useHead({
           "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Kranichweg 4a\n",
-            "addressLocality": "Schwalbach",
-            "postalCode": "66773",
+            "streetAddress": "Malstatter Markt 7",
+            "addressLocality": "Saarbrücken",
+            "postalCode": "66115",
             "addressCountry": "DE"
           }
         }

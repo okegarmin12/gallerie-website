@@ -6,7 +6,7 @@
       <v-row style="width: 100%; height: 900px" class="ma-0">
         <v-col cols="12" md="7" class="d-flex justify-center align-center">
           <header class="hero-text">
-            <h1 class="fade-in delay-1">Kontakt – immowarto</h1>
+            <h1 class="fade-in delay-1">Kontakt – Immowarto</h1>
             <h2 class="fade-in delay-2">Matterport-3D, virtuelle Rundgänge & Beratung</h2>
             <p class="fade-in pt-5 delay-3">
               Kostenlose Erstberatung. Wir melden uns in der Regel <strong>innerhalb von 24&nbsp;Stunden</strong>.
@@ -146,9 +146,9 @@ useHead({
             'telephone': '+4916092690060',
             'address': {
               '@type': 'PostalAddress',
-              'streetAddress': 'Kranichweg 4a',
-              'postalCode': '66773',
-              'addressLocality': 'Schwalbach',
+              'streetAddress': 'Malstatter Markt 7',
+              'postalCode': '66115',
+              'addressLocality': 'Saarbrücken',
               'addressCountry': 'DE'
             },
             'areaServed': [

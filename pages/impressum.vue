@@ -8,8 +8,8 @@
       <p itemprop="name">Immowarto</p>
       <p>
         <span class="footerLink" itemprop="address" itemscope itemtype="https://sc hema.org/PostalAddress">
-          <span itemprop="streetAddress">Hauptstraße 135</span><br>
-          <span itemprop="postalCode">66346</span> <span itemprop="addressLocality">Püttlingen</span>
+          <span itemprop="streetAddress">Malstatter Markt 7</span><br>
+          <span itemprop="postalCode">66115</span> <span itemprop="addressLocality">Saarbrücken</span>
         </span><br>
         Tel: <a class="footerLink"  itemprop="telephone" href="tel:+4916092690060">+49 160 92690060</a><br>
         E-Mail: <a class="footerLink  " itemprop="email" href="mailto:info@immowarto.de">info@immowarto.de</a>
@@ -103,9 +103,9 @@ useHead({
           "email": "info@immowarto.de",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Kranichweg 4a",
-            "addressLocality": "Schwalbach",
-            "postalCode": "66773",
+            "streetAddress": "Malstatter Markt 7",
+            "addressLocality": "Saarbrücken",
+            "postalCode": "66115",
             "addressCountry": "DE"
           }
         }

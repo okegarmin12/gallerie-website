@@ -19,15 +19,14 @@ const currentYear = new Date().getFullYear()
         </NuxtLink>
       </v-col>
 
-      <!-- Adresse & Kontakt -->
       <v-col class="" sm="2" cols="10">
         <div class="footer-legal" itemscope itemtype="http://schema.org/LocalBusiness">
           <h2 itemprop="name" class="footerh2">Immo<span style="color: #fe3e4b;">warto
           </span> </h2><br><br><br>
           <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-            <span itemprop="streetAddress">Hauptstr. 135</span>,
-            <span itemprop="postalCode">66346</span>,
-            <span itemprop="addressLocality">Püttlingen</span>
+            <span itemprop="streetAddress">Malstatter Markt 7</span>,
+            <span itemprop="postalCode">66115</span>,
+            <span itemprop="addressLocality">Saarbrücken</span>
           </span><br>
           <span>Telefon: <a class="footerLink mt-1" title="+4916092690060" href="tel:+4916092690060" itemprop="telephone">+49 160 92690060</a></span><br><br>
           <span class="mt-3">E-Mail: <a class="footerLink" title="info@immowarto.de" href="mailto:info@immowarto.de" itemprop="email">info@immowarto.de</a></span>
@@ -104,7 +103,6 @@ const currentYear = new Date().getFullYear()
   font-size: 40px;
 }
 
-/* Responsive */
 .footer-separator {
   height: 1px;
   background-color: #969262;
