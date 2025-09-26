@@ -71,7 +71,6 @@ export default {
     async create() {
       try {
         console.log('[create] Sende Kontaktanfrage…');
-
         var response = await $fetch('https://tier-gesundheitszentrum.com:8080/auth/kontaktaufnahme', {
           method: 'POST',
           body: {
@@ -81,15 +80,12 @@ export default {
             text: this.text,
           }
         });
-
         console.log('[create] Anfrage erfolgreich gesendet. Starte E-Mail-Versand…',response);
         await this.sendEmail();
-
         console.log('[create] Felder werden zurückgesetzt.');
         this.email = null;
         this.telefonnummer = null;
         this.text = null;
-
         console.log('[create] Vorgang abgeschlossen.');
       } catch (e) {
         console.error('[create] Fehler beim Absenden der Anfrage:', e);
@@ -98,10 +94,8 @@ export default {
     async sendEmail() {
       this.loading = true;
       console.log('[sendEmail] Starte E-Mail-Versand…');
-
       if (this.email !== '' && this.name !== '') {
         try {
-
           const responseAdmin = await $fetch('https://fastglobeit.de:8081/auth/sendMailAsHTML', {
             method: 'POST',
             body: {
@@ -129,10 +123,7 @@ export default {
             `
             }
           });
-
           console.log('[sendEmail] E-Mail an Andrea gesendet:', responseAdmin);
-
-          // Bestätigung an Absender
           const responseUser = await $fetch('https://fastglobeit.de:8081/auth/sendMailAsHTML', {
             method: 'POST',
             body: {
@@ -158,15 +149,11 @@ export default {
             `
             }
           });
-
           console.log('[sendEmail] Bestätigungs-E-Mail an Nutzer gesendet:', responseUser);
-
-          // Rücksetzen nach erfolgreicher E-Mail
           this.name = '';
           this.email = '';
           this.telefonnummer = '';
           this.text = '';
-
           console.log('[sendEmail] E-Mail-Versand abgeschlossen.');
         } catch (e) {
           console.error('[sendEmail] Fehler beim E-Mail-Versand:', e);
@@ -174,7 +161,6 @@ export default {
       } else {
         console.warn('[sendEmail] Fehlende Pflichtfelder: email oder name.');
       }
-
       this.loading = false;
     }
   }
