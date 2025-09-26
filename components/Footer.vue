@@ -18,7 +18,6 @@ const currentYear = new Date().getFullYear()
           />
         </NuxtLink>
       </v-col>
-
       <v-col class="" sm="2" cols="10">
         <div class="footer-legal" itemscope itemtype="http://schema.org/LocalBusiness">
           <h2 itemprop="name" class="footerh2">Immo<span style="color: #fe3e4b;">warto
@@ -33,7 +32,6 @@ const currentYear = new Date().getFullYear()
         </div>
       </v-col>
 
-      <!-- Kurzbeschreibung (regional) -->
       <v-col class="d-flex" sm="2" cols="10">
         <div class="footer-legal">
           <h2 class="footerh2">
@@ -47,7 +45,6 @@ const currentYear = new Date().getFullYear()
         </div>
       </v-col>
 
-      <!-- CTA -->
       <v-col class="d-flex" sm="3" cols="10">
         <v-row class="ma-0">
           <v-col class="pa-0 ma-0" cols="12">
@@ -71,10 +68,7 @@ const currentYear = new Date().getFullYear()
         </v-row>
       </v-col>
     </v-row>
-
-
     <div class="footer-separator" />
-
     <v-row class="footer-legal justify-center">
       <v-col cols="10">
         <p>&copy; {{ currentYear }} Immo
@@ -109,4 +103,5 @@ const currentYear = new Date().getFullYear()
   margin: 2rem auto 0 auto;
   width: 90%;
 }
+
 </style>
