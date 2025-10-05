@@ -190,7 +190,7 @@
              itemscope itemtype="https://schema.org/FAQPage" aria-label="FAQ">
       <v-row style="width: 100%;" class="ma-0 align-center">
         <v-col md="12" cols="12" class="d-flex justify-center flex-column mx-auto">
-          <h2 class="fs-50 fade-scroll delay-2 center">Häufige Fragen</h2>
+          <h2 itemprop="name" class="fs-50 fade-scroll delay-2 center">Häufige Fragen</h2>
 
           <!-- Q1 -->
           <div class="mt-6 fade-scroll center delay-3" style="cursor: pointer"
