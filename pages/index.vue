@@ -369,7 +369,7 @@ useHead({
     { rel: 'canonical', href: 'https://immowarto.de/' },
     { rel: 'alternate', hreflang: 'de-DE', href: 'https://immowarto.de/' },
     { rel: 'preload', as: 'image', href: '/img/Logo.png', imagesrcset: '/img/Logo.png 600w', imagesizes: '(min-width:1024px) 600px, 70vw', fetchpriority: 'high' as any },
-    {rel: 'preload', as: 'image', href: '/img/bgStartseite.jpg', fetchpriority: 'high'}
+    {rel: 'preload', as: 'image', href: '/img/bgStartseite.webp', fetchpriority: 'high'}
   ],
   script: [
     {
