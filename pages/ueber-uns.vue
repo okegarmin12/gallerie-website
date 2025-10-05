@@ -204,7 +204,7 @@
           </div>
 
           <!-- Q2 -->
-          <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <div itemprop="mainEntity" class="center" itemscope itemtype="https://schema.org/Question">
             <details class="mb-4">
               <summary><strong itemprop="name">Welche Systeme nutzt ihr?</strong></summary>
               <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
@@ -218,7 +218,7 @@
           </div>
 
           <!-- Q3 -->
-          <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+          <div itemprop="mainEntity" class="center"  itemscope itemtype="https://schema.org/Question">
             <details class="mb-4">
               <summary><strong itemprop="name">Betreut ihr auch nach dem Scan?</strong></summary>
               <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
