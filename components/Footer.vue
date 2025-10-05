@@ -11,7 +11,7 @@ const currentYear = new Date().getFullYear()
           <NuxtImg
               src="/img/LogoFooter.png"
               alt="ImmoWarto – Digitale Immobilien & Matterport 3D"
-              width="400"
+              width="360"
               height="260"
               loading="lazy"
               title="ImmoWarto  – Digitale Immobilien & Matterport 3D"
@@ -80,7 +80,7 @@ const currentYear = new Date().getFullYear()
           <li><NuxtLink class="footerLink" title="Impressum" to="/impressum">Impressum</NuxtLink></li>
           <li class="mt-1"><NuxtLink title="Datenschutz" class="footerLink" to="/datenschutz">Datenschutz</NuxtLink></li>
         </ul>
-        <ShareButtnons class="ml-5"></ShareButtnons>
+        <ShareButtnons ></ShareButtnons>
       </v-col>
     </v-row>
   </footer>

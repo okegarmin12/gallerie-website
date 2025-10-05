@@ -82,9 +82,6 @@ async function copyLink() {
     <!-- Fallback icons -->
     <nav class="share__list" aria-label="In sozialen Netzwerken teilen" v-if="canonicalUrl">
       <a :href="links.whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp teilen">WA</a>
-      <a :href="links.telegram" target="_blank" rel="noopener" aria-label="Telegram teilen">TG</a>
-      <a :href="links.facebook" target="_blank" rel="noopener" aria-label="Facebook teilen">Fb</a>
-      <a :href="links.x" target="_blank" rel="noopener" aria-label="X teilen">X</a>
       <a :href="links.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn teilen">in</a>
       <a :href="links.email" aria-label="Per E-Mail teilen">✉︎</a>
       <button type="button" @click="copyLink" aria-label="Link kopieren">⧉</button>
