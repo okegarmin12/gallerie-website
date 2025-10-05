@@ -425,6 +425,7 @@ useHead({
   height: 100%;
   background: rgba(0, 0, 0, 0.4); /* dunkler Overlay */
 }
+
 .hero1-background {
   background-image: url('/img/bgLeistungen.webp');
   background-size: cover;
