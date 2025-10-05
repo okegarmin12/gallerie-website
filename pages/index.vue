@@ -11,9 +11,10 @@
           <h2 class="fade-in delay-2">
             Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
           </h2>
-          <p class="fade-in pt-5 delay-3" itemprop="description">
-            Die Zukunft der Immobilienverwaltung beginnt digital – mit modernen 3D-Rundgängen und  <br>
-            Scans, die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
+          <p class="fade-in pt-5 delay-3">
+            Digitale 3D-Rundgänge für effiziente Immobilienverwaltung bringen Ihre Objekte online erlebbar ins Web –
+            <br>
+            mit modernen 3D-Scans, die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
           </p>
 
           <p class="fade-in pt-5 delay-4">
