@@ -80,6 +80,7 @@ const currentYear = new Date().getFullYear()
           <li><NuxtLink class="footerLink" title="Impressum" to="/impressum">Impressum</NuxtLink></li>
           <li class="mt-1"><NuxtLink title="Datenschutz" class="footerLink" to="/datenschutz">Datenschutz</NuxtLink></li>
         </ul>
+        <ShareButtnons class="ml-5"></ShareButtnons>
       </v-col>
     </v-row>
   </footer>

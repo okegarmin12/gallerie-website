@@ -5,20 +5,22 @@
       <v-col cols="12" md="7" class="d-flex justify-center align-center">
         <header class="hero-text">
           <h1 class="fade-in delay-1" itemprop="name">
-            Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
+            Digitale 3D-Rundgänge für effiziente Immobilienverwaltung
           </h1>
 
           <h2 class="fade-in delay-2">
-            Digitale 3D-Rundgänge für effiziente Immobilienverwaltung
+            Die Zukunft der <br> Immobilienverwaltung <br> beginnt digital.
           </h2>
           <p class="fade-in pt-5 delay-3" itemprop="description">
-            Wir erfassen Immobilien mit modernen 3D-Scans und schaffen digitale Rundgänge, <br>
-            die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
+            Die Zukunft der Immobilienverwaltung beginnt digital – mit modernen 3D-Rundgängen und  <br>
+            Scans, die Besichtigungen vereinfachen und Verwaltungsaufwand spürbar reduzieren.
           </p>
 
           <p class="fade-in pt-5 delay-4">
-            So gewinnen Teams Zeit, entlasten den Alltag und präsentieren Objekte <br>
-            professionell und zukunftsorientiert für Eigentümer, Mieter und Verwalter.
+            So gewinnen Teams Zeit, entlasten den Alltag und präsentieren Objekte
+            professionell, effizient und zukunftsorientiert für Eigentümer, Mieter und Verwalter.
+            <br>
+            <span class="sr-only">Die Zukunft der Immobilienverwaltung beginnt digital.</span>
           </p>
         </header>
       </v-col>
@@ -306,6 +308,7 @@
             <NuxtLink class="btn d-none d-sm-inline-block" to="/kontakt" title="Projekt besprechen">
               Projekt besprechen
             </NuxtLink>
+
           </v-col>
 
         </v-row>
@@ -343,7 +346,7 @@ onMounted(() => {
 
 
 useHead({
-  title: 'Immowarto – Digitale Immobilien & Matterport 3D | Virtuelle Rundgänge',
+  title: 'Digitale Immobilien & Matterport 3D | Virtuelle Rundgänge',
   htmlAttrs: { lang: 'de' },
   meta: [
     { name: 'description', content: 'Matterport-3D-Scans, digitale Hausaufnahmen und virtuelle Rundgänge für Mehrfamilienhäuser. Weniger Vor-Ort-Termine, mehr Transparenz und Effizient.' },
@@ -366,10 +369,12 @@ useHead({
     { name: 'twitter:image', content: 'https://immowarto.de/img/Logo.webp' }
   ],
   link: [
+    { rel: 'apple-touch-icon', sizes: '180x180', href: '/img/Logo.png' },
     { rel: 'canonical', href: 'https://immowarto.de/' },
     { rel: 'alternate', hreflang: 'de-DE', href: 'https://immowarto.de/' },
     { rel: 'preload', as: 'image', href: '/img/Logo.png', imagesrcset: '/img/Logo.png 600w', imagesizes: '(min-width:1024px) 600px, 70vw', fetchpriority: 'high' as any },
     {rel: 'preload', as: 'image', href: '/img/bgStartseite.webp', fetchpriority: 'high'}
+
   ],
   script: [
     {
