@@ -186,35 +186,54 @@
       </v-row>
     </section>
     <!-- FAQ -->
-    <section class="section3 d-flex align-center contact-page-white" itemscope itemtype="https://schema.org/FAQPage" aria-label="FAQ">
+    <section class="section3 d-flex align-center contact-page-white"
+             itemscope itemtype="https://schema.org/FAQPage" aria-label="FAQ">
       <v-row style="width: 100%;" class="ma-0 align-center">
         <v-col md="12" cols="12" class="d-flex justify-center flex-column mx-auto">
           <h2 class="fs-50 fade-scroll delay-2 center">Häufige Fragen</h2>
 
-          <div class="mt-6 fade-scroll center delay-3 " style="cursor: pointer">
+          <!-- Q1 -->
+          <div class="mt-6 fade-scroll center delay-3" style="cursor: pointer"
+               itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
             <details class="mb-4">
-              <summary><strong>Wie schnell könnt ihr starten?</strong></summary>
-              <p>In der Regel innerhalb von 1–2 Wochen. Kleinere Projekte oft schneller.</p>
-            </details>
-            <details class="mb-4">
-              <summary><strong>Welche Systeme nutzt ihr?</strong></summary>
-              <p>Wir arbeiten mit Matterport-3D (Pro-Kameras/ kompatible Sensoren) <br>
-                und liefern die Rundgänge über die Matterport-Cloud – teilbar per Link, <br>
-                auf Wunsch passwortgeschützt. Labels/POIs,  <br>
-                Snapshots und optional Grundriss-Exporte gehören dazu. <br>
-                Datenspeicherung DSGVO-konform, Zugriffe nach Absprache.</p>
-            </details>
-            <details class="mb-4">
-              <summary><strong>Betreut ihr auch nach dem Scan?</strong></summary>
-              <p>Ja – mit unserem Paket „Pflege & Updates“: Monitoring der Rundgänge/Links, <br>
-                Rescans bei Änderungen, Erweiterung der Labels/POIs, Rechte- und Zugriffsmanagement<br>
-                sowie technische Aktualisierungen. Auf Wunsch mit SLA (Service Level Agreement) und festen Reaktionszeiten.<br>
-              </p>
+              <summary><strong itemprop="name">Wie schnell könnt ihr starten?</strong></summary>
+              <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+                <p itemprop="text">In der Regel innerhalb von 1–2 Wochen. Kleinere Projekte oft schneller.</p>
+              </div>
             </details>
           </div>
+
+          <!-- Q2 -->
+          <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <details class="mb-4">
+              <summary><strong itemprop="name">Welche Systeme nutzt ihr?</strong></summary>
+              <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+                <p itemprop="text">Wir arbeiten mit Matterport-3D (Pro-Kameras/ kompatible Sensoren) <br>
+                  und liefern die Rundgänge über die Matterport-Cloud – teilbar per Link, <br>
+                  auf Wunsch passwortgeschützt. Labels/POIs,  <br>
+                  Snapshots und optional Grundriss-Exporte gehören dazu. <br>
+                  Datenspeicherung DSGVO-konform, Zugriffe nach Absprache.</p>
+              </div>
+            </details>
+          </div>
+
+          <!-- Q3 -->
+          <div itemprop="mainEntity" itemscope itemtype="https://schema.org/Question">
+            <details class="mb-4">
+              <summary><strong itemprop="name">Betreut ihr auch nach dem Scan?</strong></summary>
+              <div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
+                <p itemprop="text">Ja – mit unserem Paket „Pflege & Updates“: Monitoring der Rundgänge/Links, <br>
+                  Rescans bei Änderungen, Erweiterung der Labels/POIs, Rechte- und Zugriffsmanagement<br>
+                  sowie technische Aktualisierungen. Auf Wunsch mit SLA (Service Level Agreement) und festen Reaktionszeiten.<br>
+                </p>
+              </div>
+            </details>
+          </div>
+
         </v-col>
       </v-row>
     </section>
+
   </div>
 </template>
 
@@ -285,7 +304,7 @@ useHead({
             'url': 'https://immowarto.de/',
             'logo': 'https://immowarto.de/img/Logo.webp',
             'image': 'https://immowarto.de/img/Logo.webp',
-            'email': 'info@immowarte.de',
+            'email': 'info@immowarto.de',
             'telephone': '+4916092690060',
             'address': {
               '@type': 'PostalAddress',
@@ -307,36 +326,6 @@ useHead({
             'name': 'immowarto',
             'inLanguage': 'de'
           },
-          {
-            '@type': 'FAQPage',
-            '@id': 'https://immowarto.de/ueber-uns#faq',
-            'mainEntity': [
-              {
-                '@type': 'Question',
-                'name': 'Wie schnell könnt ihr starten?',
-                'acceptedAnswer': {
-                  '@type': 'Answer',
-                  'text': 'In der Regel innerhalb von 1–2 Wochen nach Klärung von Umfang, Zugängen und Terminen.'
-                }
-              },
-              {
-                '@type': 'Question',
-                'name': 'Welche Systeme nutzt ihr?',
-                'acceptedAnswer': {
-                  '@type': 'Answer',
-                  'text': 'Matterport-3D (Pro-Kameras/kompatible Sensoren) mit Bereitstellung über die Matterport-Cloud – teilbar per Link, optional passwortgeschützt oder als Website-Einbettung. Inklusive Labels/POIs, Snapshots und auf Wunsch Grundriss-Export. DSGVO-konforme Speicherung, Zugriffe nach Absprache.'
-                }
-              },
-              {
-                '@type': 'Question',
-                'name': 'Betreut ihr auch nach dem Launch?',
-                'acceptedAnswer': {
-                  '@type': 'Answer',
-                  'text': 'Ja – mit „Pflege & Updates“: Monitoring der Links, Rescans bei Änderungen, Erweiterung der Labels/POIs, Rechte- und Zugriffsmanagement sowie technische Aktualisierungen. Auf Wunsch mit SLA und festen Reaktionszeiten.'
-                }
-              }
-            ]
-          }
         ]
       })
     }
