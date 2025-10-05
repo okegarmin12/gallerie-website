@@ -160,7 +160,6 @@
                 </p>
                 <ul>
                   <li>Matterport-3D-Aufnahme von Eingangsbereich, Treppenhaus, Keller, Heizungsraum</li>
-                  <br>
                   <li>Digitale Beschriftung der wichtigen Punkte</li>
                 </ul>
               </div>
@@ -189,9 +188,8 @@
                 </p>
                 <ul>
                   <li>Realistischer 3D-Rundgang der Einheit</li>
-                  <br>
+
                   <li>Klare Darstellung von Zustand & Ausstattung</li>
-                  <br>
                   <li>Optimal zur Vorbereitung virtueller Besichtigungen</li>
                 </ul>
               </div>
@@ -220,9 +218,9 @@
                 </p>
                 <ul>
                   <li>Durchführung virtueller Wohnungsbesichtigungen</li>
-                  <br>
+
                   <li>Einholung von Interessenten-Infos per Checkliste</li>
-                  <br>
+
                   <li>Zeitsparende Vorauswahl & klare Kommunikation</li>
                 </ul>
               </div>
@@ -251,9 +249,9 @@
                 </p>
                 <ul>
                   <li> Besichtigungs-Komfort-Paket inklusiv</li>
-                  <br>
+
                   <li>Organisation & Durchführung der virtuellen Besichtigungen</li>
-                  <br>
+
                   <li>Vorbereitung der Übergabe inkl. Zustandsdokumentation</li>
                 </ul>
               </div>
@@ -370,7 +368,7 @@ useHead({
   link: [
     { rel: 'canonical', href: 'https://immowarto.de/' },
     { rel: 'alternate', hreflang: 'de-DE', href: 'https://immowarto.de/' },
-    { rel: 'preload', as: 'image', href: '/img/Globus.webp', imagesrcset: '/img/Globus.webp 600w', imagesizes: '(min-width:1024px) 600px, 70vw', fetchpriority: 'high' as any },
+    { rel: 'preload', as: 'image', href: '/img/Logo.png', imagesrcset: '/img/Logo.png 600w', imagesizes: '(min-width:1024px) 600px, 70vw', fetchpriority: 'high' as any },
   ],
   script: [
     {
@@ -546,7 +544,7 @@ border-radius: 19px 19px 0 0 !important;
   }
 }
 .hero-background {
-  background-image: url('/img/bgStartseite.jpg');
+  background-image: url('/img/bgStartseite.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
