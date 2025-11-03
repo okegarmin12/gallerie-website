@@ -17,6 +17,7 @@ const currentYear = new Date().getFullYear()
               title="ImmoWarto  – Digitale Immobilien & Matterport 3D"
           />
         </NuxtLink>
+
       </v-col>
       <v-col class="" sm="2" cols="10">
         <div class="footer-legal" itemscope itemtype="http://schema.org/LocalBusiness">
